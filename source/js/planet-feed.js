@@ -16,9 +16,9 @@
   var SITE_BASE = 'https://mazhenren.github.io/impulsewave';
   // Waline 服务端（与 _config.stellar.yml 中的 comments.waline.serverURL 保持一致）
   var WALINE_API = 'https://waline-on-worker.ihuige-waline.workers.dev';
-  var COLLAPSE_HEIGHT = 320;
+  var COLLAPSE_HEIGHT = 400;
   // 正文字符数阈值：与高度阈值满足任一条件即折叠（移动端/PC 使用同一套阈值）
-  var COLLAPSE_CHARS = 200;
+  var COLLAPSE_CHARS = 300;
 
   var feedPromise = null;
   function loadFeed() {
@@ -675,16 +675,12 @@
     }
 
     var actions = buildActions(item, author);
-    // 标签排在互动栏之后（参考星球卡片：按钮 → 分隔线 → 标签）
-    if (tags) {
-      var bar = actions.querySelector('.planet-actions');
-      if (bar && bar.parentNode) bar.parentNode.insertBefore(tags, bar.nextSibling);
-      else actions.insertBefore(tags, actions.firstChild);
-    }
 
     node.appendChild(header);
     node.appendChild(body);
     node.appendChild(actions);
+    // 标签排在正文与互动栏之间（正文 → 查看全文 → 标签 → 赞/评论）
+    if (tags) node.insertBefore(tags, actions);
     return node;
   }
 
@@ -783,17 +779,20 @@
       return body.scrollHeight > COLLAPSE_HEIGHT;
     }
 
+    var EXPAND_LABEL = '查看全文<span class="planet-expand-arrow">›</span>';
+
     function ensureButton() {
       var btn = node.querySelector('.planet-expand');
       if (btn) return btn;
       btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'planet-expand';
-      btn.textContent = '展开全文';
+      btn.innerHTML = EXPAND_LABEL;
       btn.addEventListener('click', function () { toggle(); });
-      // 展开按钮放在操作栏上方，操作栏始终贴在卡片底部
-      var foot = node.querySelector('.planet-foot') || node.querySelector('.planet-actions');
-      if (foot && foot.parentNode === node) node.insertBefore(btn, foot);
+      // 位置：正文 → 查看全文 → 标签 → 互动栏
+      var ref = node.querySelector('.planet-tags') ||
+        node.querySelector('.planet-foot') || node.querySelector('.planet-actions');
+      if (ref && ref.parentNode === node) node.insertBefore(btn, ref);
       else node.appendChild(btn);
       return btn;
     }
@@ -801,7 +800,7 @@
     function collapse() {
       node.classList.add('planet-collapsed');
       body.style.maxHeight = COLLAPSE_HEIGHT + 'px';
-      ensureButton().textContent = '展开全文';
+      ensureButton().innerHTML = EXPAND_LABEL;
     }
 
     function expand(userAction) {

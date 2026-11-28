@@ -260,17 +260,17 @@
   color: var(--text-p3);
 }
 
-/* 卡片标签：位于互动栏下方，按钮 → 分隔线 → 标签 */
+/* 卡片标签：位于「查看全文」与互动栏之间，字号略小于正文 */
 .planet-feed .planet-tags {
   justify-content: flex-start;
-  margin-top: 0.75rem;
-  padding-top: 0.75rem;
-  border-top: 1px solid var(--block-border);
-  column-gap: 0.6rem;
+  margin: 0.35rem 0 0;
+  padding: 0;
+  column-gap: 0.45rem;
 }
 
 .planet-feed .planet-tags .tag {
-  font-size: 12px;
+  font-size: 11px;
+  padding: 0.1rem 0.45rem;
 }
 
 /* ============ 卡片底部：觉得很赞 / 评论预览 / 内联评论 ============ */
@@ -530,23 +530,29 @@
   pointer-events: none;
 }
 
+/* 「查看全文」：文字链接样式，与星球卡片一致 */
 .planet-expand {
-  width: 100%;
-  margin-top: 4px;
-  padding: 8px 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  width: auto;
+  margin-top: 2px;
+  padding: 2px 0;
   font-size: 13px;
-  font-weight: 500;
-  color: var(--text-p1);
-  background: var(--block);
-  border: 1px solid var(--block-border);
-  border-radius: 8px;
+  color: var(--accent);
+  background: none;
+  border: none;
   cursor: pointer;
-  transition: all .15s ease-in-out;
+  transition: opacity .15s ease-in-out;
 }
 
 .planet-expand:hover {
-  background: var(--block-border);
-  color: var(--accent);
+  opacity: .7;
+}
+
+.planet-expand-arrow {
+  font-size: 1.15em;
+  line-height: 1;
 }
 
 /* ============ 星球帖文章页：不显示文章标题 ============ */
