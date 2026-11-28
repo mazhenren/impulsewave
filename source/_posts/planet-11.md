@@ -6,8 +6,6 @@ categories:
   - 技术分析
 tags:
   - 黄金
-  - 技术分析
-  - 波浪理论
 comments:
   enabled: false
 ---
