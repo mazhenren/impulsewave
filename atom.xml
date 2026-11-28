@@ -10,7 +10,7 @@
   <rights>All rights reserved 2026, 薛定谔</rights>
   <subtitle>交易系统 · 复盘记录 · 风险管理</subtitle>
   <title>股票期货外汇技术分析笔记</title>
-  <updated>2026-11-28T15:06:11.648Z</updated>
+  <updated>2026-11-28T15:10:21.107Z</updated>
   <entry>
     <author>
       <name>薛定谔</name>
@@ -25,7 +25,7 @@
     <published>2026-11-12T03:00:00.000Z</published>
     <summary>站点定位说明：记录股票、期货、外汇三个市场里可复用的技术分析流程、交易复盘与风控规则，不写行情点评，不荐股，不展示无法核验的业绩。</summary>
     <title>写在开始：这个站点记录什么</title>
-    <updated>2026-11-28T15:06:11.648Z</updated>
+    <updated>2026-11-28T15:10:21.107Z</updated>
   </entry>
   <entry>
     <author>
@@ -33,8 +33,6 @@
     </author>
     <category term="技术分析" scheme="https://mazhenren.github.io/impulsewave/categories/%E6%8A%80%E6%9C%AF%E5%88%86%E6%9E%90/"/>
     <category term="黄金" scheme="https://mazhenren.github.io/impulsewave/tags/%E9%BB%84%E9%87%91/"/>
-    <category term="技术分析" scheme="https://mazhenren.github.io/impulsewave/tags/%E6%8A%80%E6%9C%AF%E5%88%86%E6%9E%90/"/>
-    <category term="波浪理论" scheme="https://mazhenren.github.io/impulsewave/tags/%E6%B3%A2%E6%B5%AA%E7%90%86%E8%AE%BA/"/>
     <content>
       <![CDATA[<p>2021.09.25 发表，转载 D 版</p><h2 id="黄金技术分析"><a href="#黄金技术分析" class="headerlink" title="黄金技术分析"></a>黄金技术分析</h2><p>黄金周线两次在三分之一阻速线受阻，未来也是一个重要的阻力位，突破才能打开上升空间。</p><p>下跌浪形为楔形，级别为 89waves，MACD 有底背离的迹象，可能已经止跌了。</p><p>综上所述，黄金大概率是横向扩张。</p><p><img src="https://cdn.jsdelivr.net/gh/mazhenren/impulsewave@gh-pages/images/notes/px-20210927-2347/01.jpg" alt="图1" width="1168" height="1250" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/impulsewave/images/notes/px-20210927-2347/01.jpg'"></p><p><img src="https://cdn.jsdelivr.net/gh/mazhenren/impulsewave@gh-pages/images/notes/px-20210927-2347/02.jpg" alt="图2" width="618" height="600" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/impulsewave/images/notes/px-20210927-2347/02.jpg'"></p>]]>
     </content>
@@ -43,18 +41,13 @@
     <published>2021-09-27T15:47:00.000Z</published>
     <summary>黄金周线两次在三分之一阻速线受阻，下跌浪形为楔形、MACD 出现底背离迹象，判断可能已经止跌，大概率横向扩张。</summary>
     <title>陈皮梨汤 · 黄金技术分析：周线楔形止跌</title>
-    <updated>2026-11-28T15:06:11.648Z</updated>
+    <updated>2026-11-28T15:10:21.107Z</updated>
   </entry>
   <entry>
     <author>
       <name>薛定谔</name>
     </author>
     <category term="交易笔记" scheme="https://mazhenren.github.io/impulsewave/categories/%E4%BA%A4%E6%98%93%E7%AC%94%E8%AE%B0/"/>
-    <category term="交易清单" scheme="https://mazhenren.github.io/impulsewave/tags/%E4%BA%A4%E6%98%93%E6%B8%85%E5%8D%95/"/>
-    <category term="ETF" scheme="https://mazhenren.github.io/impulsewave/tags/ETF/"/>
-    <category term="期货" scheme="https://mazhenren.github.io/impulsewave/tags/%E6%9C%9F%E8%B4%A7/"/>
-    <category term="外汇" scheme="https://mazhenren.github.io/impulsewave/tags/%E5%A4%96%E6%B1%87/"/>
-    <category term="复盘" scheme="https://mazhenren.github.io/impulsewave/tags/%E5%A4%8D%E7%9B%98/"/>
     <content>
       <![CDATA[<p>股票（ETF）/ 外汇 / 大宗商品 / BTC —— 复盘总结</p><p><strong>原则</strong></p><ul><li>一：不做短线，只做中长线</li><li>二：不赌消息，不满仓</li><li>三：稳健盈利，快乐投机</li></ul><p>本人笔记中所谓的点位区间只是基于技术分析手段计算出来的概率较大的变轨点，并不意味着一定会变轨。</p><p>投机是一个概率游戏，仓位管理很重要。</p><p>交易品种，可在主页点击搜索按钮进行搜索。</p><h2 id="股票-ETF"><a href="#股票-ETF" class="headerlink" title="股票 / ETF"></a>股票 / ETF</h2><ul><li>上证指数（指数分析）</li><li>华宝油气LOF（已清仓）</li><li>中概互联<ul><li>中概互联ETF（513050）（已清仓）</li><li>中概互联KWEB.US</li></ul></li><li>环保ETF（已清仓）</li><li>全指金融（指数分析）<ul><li>金融地产ETF（159940）（已清仓）</li></ul></li><li>传媒ETF（已清仓）</li><li>医药ETF / 创新药ETF</li><li>医疗ETF</li><li>恒生医疗ETF（已清仓）</li><li>信息ETF（已清仓）</li><li>中证酒指数（指数分析）<ul><li>酒ETF</li><li>贵州茅台</li></ul></li><li>券商ETF（已清仓）</li><li>证券保险ETF（512070）</li><li>中证1000指数（指数分析）<ul><li>中证1000增强ETF（159677）（已清仓）</li><li>中证1000ETF（159845）（已清仓）</li></ul></li><li>恒生指数（指数分析）<ul><li>盈富基金（代码02800或82800）＝国内的恒生ETF</li><li>iShares MSCI 香港ETF（EWH.US）（已清仓）</li></ul></li><li>恒瑞医药（已清仓）</li><li>百济神州（BGNE.US）</li><li>阿里巴巴</li><li>小米集团（已清仓）</li><li>拼多多</li><li>比亚迪</li><li>五粮液（已清仓）</li><li>万科</li><li>滴滴</li><li>京东</li><li>京东健康（已清仓）</li><li>京东物流（已清仓）</li><li>美团</li><li>牧原股份（已清仓）</li><li>顺鑫农业（已清仓）</li><li>华海药业（已清仓）</li><li>微创医疗（已清仓）</li><li>通策医疗（已清仓）</li><li>药明康德</li><li>迈瑞医疗</li><li>药明生物（已清仓）</li><li>腾讯控股</li><li>宁德时代</li><li>中国移动</li><li>中国石油（已清仓）</li><li>中国海洋石油</li><li>中国平安</li><li>伊利股份</li><li>重庆啤酒</li><li>泡泡玛特</li><li>科伦药业（已清仓）</li><li>化工行业（指数分析）<ul><li>万华化学</li><li>荣盛石化</li><li>恒力石化</li><li>恒逸石化</li></ul></li><li>中证新能源指数（指数分析）<ul><li>电池ETF</li></ul></li><li>内地消费（指数分析）<ul><li>消费ETF</li></ul></li><li>半导体ETF（已清仓）</li><li>芯片ETF（已清仓）</li><li>中芯国际（已清仓）</li><li>中证银行指数（指数分析）<ul><li>招商银行</li><li>邮储银行</li></ul></li><li>科创板（指数分析）<ul><li>科创50ETF（已清仓）</li><li>SSE Star Market 50 Index ETF（科创板50ETF KSTR.US）（已清仓）</li></ul></li><li>养老产业（指数分析）<ul><li>养老ETF（已清仓）</li></ul></li><li>红利指数（指数分析）<ul><li>100红利ETF（515100）</li><li>红利低波动ETF（563020）</li><li>恒生高股息ETF（513690）</li><li>中证红利ETF（已清仓）</li><li>GX恒生高股息率ETF（03110）（已清仓）</li></ul></li><li>中证500（指数分析）<ul><li>500增强ETF（561550）</li><li>中证500ETF（510500）</li><li>中证500ETF - 德银嘉实（ASHS.US）（已清仓）</li></ul></li><li>沪深300（指数分析）<ul><li>300增强ETF（561990）</li><li>沪深300ETF - 德银嘉实（ASHR.US）</li></ul></li><li>上证50（指数分析）<ul><li>上证50ETF</li></ul></li><li>FTSE China50 Index（指数分析见：新华富时A50股指期货的分析）<ul><li>iShares中国大盘股ETF（FXI.US）</li></ul></li><li>标普500ETF（VOO.US）</li><li>纳斯达克ETF（QQQ.US）</li><li>特斯拉（TSLA）</li><li>卡夫亨氏（KHC）</li><li>可口可乐（KO）</li><li>伯克希尔B（BRK）</li><li>liberty siriusXM series A（LSXMA.US）（已合并到siri公司，已清仓）</li><li>sirius XM（SIRI.US）（已清仓）</li><li>中国ETF（MCHI.US）（已清仓）</li><li>10年中国国债ETF（511260）</li><li>30年中国国债ETF（511090）</li><li>国债ETF平安（511020）</li><li>国开债ETF平安（159651）</li><li>美国抗通货膨胀债券（TIP）</li><li>长期美债ETF<ul><li>美国延期国债 ETF-Vanguard（EDV）</li><li>20年期以上美国国债（TLT）</li></ul></li><li>短期美债ETF<ul><li>嘉信短期美国国债 ETF（SCHO.US）</li><li>领航短期美国国债 ETF（VGSH.US）</li><li>短期抗通膨债券 ETF-Vanguard（VTIP.US）</li></ul></li><li>ARK 基金<ul><li>ARK创新ETF（ARKK.US）（已清仓）</li><li>ARK生物基因科技进化ETF（ARKG.US）（已清仓）</li><li>ARK自动驾驶与机器人ETF（ARKQ.US）（已清仓）</li><li>ARK下一代互联网ETF（ARKW.US）（已清仓）</li></ul></li><li>大宗商品ETF：iShares标普GSCI商品指数信托ETF（GSG.US）</li><li>美国不动产信托指数 ETF-Vanguard（VNQ.US）（已清仓）</li><li>美国消费：美国日常消费精选ETF（XLP.US）</li><li>美国医药医疗：医疗保健精选行业指数ETF（XLV.US）</li><li>美国能源：能源指数ETF（XLE.US）</li><li>联合健康</li><li>诺和诺德</li><li>比特币基金（FBTC.US）（已清仓）</li><li>华夏基金华润有巢reits（已清仓）</li><li>豆粕ETF</li></ul><h2 id="期货-期权"><a href="#期货-期权" class="headerlink" title="期货 / 期权"></a>期货 / 期权</h2><p><strong>外盘</strong></p><ul><li>黄金</li><li>白银</li><li>原油</li><li>伦铜</li><li>铁矿石</li><li>BTC</li><li>2年美债期货</li><li>10年美债期货</li><li>30年美债期货</li><li>DAX股指期货（德国）</li><li>恒生股指期货</li><li>标普500股指期货</li><li>纳斯达克股指期货</li><li>罗素2000股指期货</li><li>道琼斯股指期货</li><li>新华富时A50股指期货</li><li>瘦肉猪</li><li>小麦</li><li>豆粕</li></ul><p><strong>内盘（内盘期货已全部清仓，退出国内期货投资）</strong></p><ul><li>生猪</li><li>玉米</li><li>铁矿石（走势结构跟国际铁矿石一样）</li><li>玻璃</li><li>甲醇</li><li>棕榈油</li></ul><h2 id="汇率"><a href="#汇率" class="headerlink" title="汇率"></a>汇率</h2><ul><li>欧元兑美元</li><li>美元兑日元</li></ul>]]>
     </content>
@@ -63,6 +56,6 @@
     <published>2021-09-27T14:51:00.000Z</published>
     <summary>个人交易品种清单与三条原则：不做短线只做中长线、不赌消息不满仓、稳健盈利快乐投机。覆盖股票与 ETF、期货期权、汇率，并标注了已清仓品种。</summary>
     <title>陈皮梨汤 · 交易品种清单</title>
-    <updated>2026-11-28T15:06:11.648Z</updated>
+    <updated>2026-11-28T15:10:21.107Z</updated>
   </entry>
 </feed>
