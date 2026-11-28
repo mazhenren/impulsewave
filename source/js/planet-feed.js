@@ -649,9 +649,10 @@
     content.innerHTML = item.html || '';
     body.appendChild(content);
 
+    var tags = null;
     if (item.tags && item.tags.length) {
       // 与文章页 .article-tags 保持同一套样式与交互：点击进入对应标签/分类页
-      var tags = document.createElement('div');
+      tags = document.createElement('div');
       tags.className = 'article-tags planet-tags';
       item.tags.forEach(function (tag) {
         var name = tagName(tag);
@@ -670,12 +671,20 @@
         link.textContent = name;
         tags.appendChild(link);
       });
-      if (tags.children.length) body.appendChild(tags);
+      if (!tags.children.length) tags = null;
+    }
+
+    var actions = buildActions(item, author);
+    // 标签排在互动栏之后（参考星球卡片：按钮 → 分隔线 → 标签）
+    if (tags) {
+      var bar = actions.querySelector('.planet-actions');
+      if (bar && bar.parentNode) bar.parentNode.insertBefore(tags, bar.nextSibling);
+      else actions.insertBefore(tags, actions.firstChild);
     }
 
     node.appendChild(header);
     node.appendChild(body);
-    node.appendChild(buildActions(item, author));
+    node.appendChild(actions);
     return node;
   }
 

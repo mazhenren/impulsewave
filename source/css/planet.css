@@ -260,10 +260,12 @@
   color: var(--text-p3);
 }
 
-/* 卡片标签：复用文章页 .article-tags / .tag 组件，仅调整排布 */
+/* 卡片标签：位于互动栏下方，按钮 → 分隔线 → 标签 */
 .planet-feed .planet-tags {
   justify-content: flex-start;
-  padding: 0.45rem 0 0;
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--block-border);
   column-gap: 0.6rem;
 }
 
