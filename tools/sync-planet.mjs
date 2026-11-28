@@ -56,6 +56,18 @@ function toLocalDate(iso) {
   return d.toISOString().replace('T', ' ').slice(0, 19);
 }
 
+/**
+ * 发布时间：Issue 正文的「### 日期」可覆盖 Issue 创建时间，用于补录旧文。
+ * 支持 YYYY-MM-DD / YYYY-MM-DD HH:mm / YYYY-MM-DD HH:mm:ss，统一补齐为完整时间。
+ */
+function normalizeDate(text, fallback) {
+  const s = String(text || '').trim();
+  if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return s + ' 08:00:00';
+  if (/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/.test(s)) return s + ':00';
+  if (/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}$/.test(s)) return s;
+  return fallback;
+}
+
 /** 解析 Issue Form 生成的 "### 字段" 分节 */
 function parseBody(body) {
   const sections = {};
@@ -219,6 +231,8 @@ for (const issue of plain) {
       .slice(0, 100);
   }
   const cover = pick(sections['封面图']);
+  // 补录旧文时用「### 日期」覆盖 Issue 创建时间；未填则回退到 Issue 创建时间
+  const date = normalizeDate(pick(sections['日期']), toLocalDate(issue.created_at));
 
   // 变更检测：标题+正文+标签+级别 任意变化才重写文件
   const checksum = crypto
@@ -226,7 +240,8 @@ for (const issue of plain) {
     // 'fm-v10'：front matter 结构版本，改动生成格式时递增以强制重写存量文件
     // v9：图片改为下载到 source/images/planet/<n>/ 并改写为站内路径
     // v10：移除 sitemap/visibility 关闭项，星球帖正常进入 sitemap 与站内搜索
-    .update([issue.title, issue.body || '', labels.join(','), pinned, featured, 'fm-v10'].join('\u0000'))
+    // v11：支持「### 日期」覆盖发布时间（补录旧文）
+    .update([issue.title, issue.body || '', labels.join(','), pinned, featured, 'fm-v11'].join('\u0000'))
     .digest('hex')
     .slice(0, 12);
 
@@ -245,7 +260,7 @@ for (const issue of plain) {
     const fm = [
       '---',
       `title: "${escYaml(issue.title)}"`,
-      `date: ${toLocalDate(issue.created_at)}`,
+      `date: ${date}`,
       `description: "${escYaml(description)}"`
     ];
     if (prevAbbrlink) fm.push(`abbrlink: ${prevAbbrlink}`);
