@@ -4,6 +4,11 @@ on:
   push:
     branches: [master]
   workflow_dispatch:
+    inputs:
+      purge_images:
+        description: '全量清理 jsDelivr 图片缓存（换压缩策略/替换同名图片时勾选）'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -34,9 +39,11 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./public
 
-      # 图片走 jsDelivr（@gh-pages）前置，部署后清理该分支上的图片缓存，
-      # 否则换图/换压缩策略后 12 小时内仍会命中旧文件
+      # 图片走 jsDelivr（@gh-pages）前置。
+      # 全量 purge 是 O(图片数) 次 HTTP 请求（当前 2000+ 张，约十几分钟），
+      # 只在手动勾选 purge_images 时执行；日常部署依赖 jsDelivr 12 小时缓存自然过期。
       - name: Purge jsDelivr cache for images
+        if: github.event_name == 'workflow_dispatch' && inputs.purge_images
         run: |
           find public/images -type f \( -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.png' -o -iname '*.webp' \) | while read -r f; do
             rel="${f#public/}"

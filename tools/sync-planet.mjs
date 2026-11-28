@@ -27,6 +27,8 @@ const postsDir = path.join(root, 'source', '_posts');
 const dataDir = path.join(root, 'source', '_data');
 const imagesDir = path.join(root, 'source', 'images', 'planet');
 const metaPath = path.join(dataDir, 'planet-meta.json');
+// 批量导入帖的编号段（tools/import-planet.mjs 产出），不属于 Issue 同步范围
+const IMPORT_MIN = 100000;
 
 const repo = process.env.GITHUB_REPOSITORY || 'mazhenren/impulsewave';
 const token = process.env.GITHUB_TOKEN;
@@ -299,6 +301,8 @@ for (const issue of plain) {
 for (const f of fs.readdirSync(postsDir)) {
   if (/^planet-\d+(\b|-)/.test(f) && f.endsWith('.md') && !keep.has(f)) {
     const num = parseInt(f.match(/^planet-(\d+)/)[1], 10);
+    // 导入帖由本地导入脚本维护，Issue 同步不得清理
+    if (num >= IMPORT_MIN) continue;
     fs.unlinkSync(path.join(postsDir, f));
     fs.rmSync(path.join(imagesDir, String(num)), { recursive: true, force: true });
     removed++;

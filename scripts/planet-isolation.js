@@ -85,6 +85,8 @@ hexo.extend.generator.register('planet-legacy-redirect', function () {
   const siteUrl = String(this.config.url || '').replace(/\/+$/, '');
   return this.model('Post').find({ published: true }).toArray()
     .filter(isPlanetPost)
+    // 批量导入帖（编号 ≥100000）从未在 /posts/ 下发布过，无需旧地址跳转页
+    .filter(post => (parseIssueNumber(post.source) || 0) < 100000)
     .map(post => {
       const id = planetLinkId(post);
       const target = siteUrl + '/plants/' + id + '/';
