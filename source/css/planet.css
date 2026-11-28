@@ -149,6 +149,26 @@
   font-size: 14px;
 }
 
+/* 信息流分批加载按钮：跟着卡片宽度，沿用主题描边风格 */
+.planet-load-more {
+  display: block;
+  width: 100%;
+  margin: 1rem 0 2rem;
+  padding: 0.6rem 0;
+  font-size: 13px;
+  color: var(--text-p2);
+  background: var(--block);
+  border: 1px solid var(--block-border);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: color .15s ease, border-color .15s ease;
+}
+
+.planet-load-more:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
 .planet-feed .body p.title {
   display: none;
 }

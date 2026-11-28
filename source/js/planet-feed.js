@@ -709,7 +709,7 @@
 
   /* ============ 模块 2：话题标签筛选栏 ============ */
 
-  function buildFilter(container, posts) {
+  function buildFilter(container, posts, onSelect) {
     var counts = {};
     posts.forEach(function (item) {
       (item.tags || []).forEach(function (tag) {
@@ -741,17 +741,14 @@
     });
 
     function apply(selected) {
-      container.querySelectorAll('.timenode').forEach(function (node) {
-        var labels = (node.dataset.labels || '').split('\u0001');
-        var show = !selected || labels.indexOf(selected) !== -1;
-        node.style.display = show ? '' : 'none';
-      });
       bar.querySelectorAll('.planet-chip').forEach(function (chip) {
         var active = selected
           ? chip.dataset.label === selected
           : !chip.dataset.label;
         chip.classList.toggle('active', active);
       });
+      // 分批渲染下不能只隐藏已生成的卡片，交给入口按标签重新渲染
+      if (typeof onSelect === 'function') onSelect(selected);
     }
 
     bar.addEventListener('click', function (e) {
@@ -1040,6 +1037,9 @@
 
   /* ============ 信息流页入口 ============ */
 
+  // 分批渲染：2000+ 条一次性建 DOM 会卡死页面，滚动到底再续一批
+  var PAGE_SIZE = 20;
+
   function initFeed() {
     var container = document.querySelector('.planet-feed[data-api]');
     // 主题的部分导航可能重复执行初始化，加幂等保护避免重复渲染
@@ -1054,19 +1054,67 @@
       }
       var author = data.author || {};
       var pinned = data.posts.filter(function (p) { return p && p.pinned; });
-      var list = data.posts.filter(function (p) { return p && !p.pinned; });
+      var all = data.posts.filter(function (p) { return p && !p.pinned; });
 
-      try {
-        if (pinned.length) renderPinned(container, pinned);
-        list.forEach(function (item) { container.appendChild(buildPost(item, author)); });
-        if (list.length) buildFilter(container, list);
+      var state = { list: all, rendered: 0 };
 
+      var more = document.createElement('button');
+      more.type = 'button';
+      more.className = 'planet-load-more';
+      more.textContent = '加载更多';
+      more.hidden = true;
+
+      function appendBatch() {
+        var batch = state.list.slice(state.rendered, state.rendered + PAGE_SIZE);
+        if (!batch.length) return;
+        var frag = document.createDocumentFragment();
+        batch.forEach(function (item) { frag.appendChild(buildPost(item, author)); });
+        container.appendChild(frag);
+        state.rendered += batch.length;
+
+        container.querySelectorAll('.timenode').forEach(function (node) {
+          if (!node.dataset.collapseInit) setupCollapse(node);
+        });
         // 主题懒加载扫描后注入的图片，需要手动接入
         if (typeof window.wrapLazyloadImages === 'function') {
           window.wrapLazyloadImages(container);
         }
-        container.querySelectorAll('.timenode').forEach(setupCollapse);
-        hydrateWaline(container, list);
+        hydrateWaline(container, batch);
+
+        more.hidden = state.rendered >= state.list.length;
+      }
+
+      function reset(list) {
+        state.list = list;
+        state.rendered = 0;
+        container.innerHTML = '';
+        appendBatch();
+        if (state.list.length > PAGE_SIZE && !more.parentNode) {
+          container.parentNode.insertBefore(more, container.nextSibling);
+        }
+      }
+
+      try {
+        if (pinned.length) renderPinned(container, pinned);
+        reset(all);
+        if (all.length) {
+          buildFilter(container, all, function (label) {
+            var filtered = !label
+              ? all
+              : all.filter(function (item) {
+                  return (item.tags || []).some(function (t) { return tagName(t) === label; });
+                });
+            reset(filtered);
+          });
+        }
+        more.addEventListener('click', appendBatch);
+        // 滚到「加载更多」附近自动续一屏
+        if ('IntersectionObserver' in window) {
+          var io = new IntersectionObserver(function (entries) {
+            if (entries.some(function (e) { return e.isIntersecting; })) appendBatch();
+          }, { rootMargin: '600px' });
+          io.observe(more);
+        }
       } catch (err) {
         container.dataset.rendered = 'error';
         if (window.console && console.warn) console.warn('[planet] 信息流渲染失败', err);
