@@ -194,6 +194,8 @@ footer:
 
     本站为个人研究与交易记录，不构成任何投资建议。本站所有文章除特别声明外，均采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 许可协议，转载请注明出处。
 
+    Copyright @ 2021-2026 薛定谔
+
 ######## 注入 ########
 # v2 只有 head_begin/head_end/body_begin/body_end，字符串形式（不再是数组）
 inject:
