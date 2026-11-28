@@ -10,7 +10,7 @@
   <rights>All rights reserved 2026, 薛定谔</rights>
   <subtitle>交易系统 · 复盘记录 · 风险管理</subtitle>
   <title>股票期货外汇技术分析笔记</title>
-  <updated>2026-11-28T16:09:17.244Z</updated>
+  <updated>2026-11-28T17:40:12.256Z</updated>
   <entry>
     <author>
       <name>薛定谔</name>
@@ -25,23 +25,7 @@
     <published>2026-11-12T03:00:00.000Z</published>
     <summary>站点定位说明：记录股票、期货、外汇三个市场里可复用的技术分析流程、交易复盘与风控规则，不写行情点评，不荐股，不展示无法核验的业绩。</summary>
     <title>写在开始：这个站点记录什么</title>
-    <updated>2026-11-28T16:09:17.244Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>薛定谔</name>
-    </author>
-    <category term="技术分析" scheme="https://mazhenren.github.io/impulsewave/categories/%E6%8A%80%E6%9C%AF%E5%88%86%E6%9E%90/"/>
-    <category term="黄金" scheme="https://mazhenren.github.io/impulsewave/tags/%E9%BB%84%E9%87%91/"/>
-    <content>
-      <![CDATA[<p>2021.09.25 发表，转载 D 版</p><h2 id="黄金技术分析"><a href="#黄金技术分析" class="headerlink" title="黄金技术分析"></a>黄金技术分析</h2><p>黄金周线两次在三分之一阻速线受阻，未来也是一个重要的阻力位，突破才能打开上升空间。</p><p>下跌浪形为楔形，级别为 89waves，MACD 有底背离的迹象，可能已经止跌了。</p><p>综上所述，黄金大概率是横向扩张。</p><p><img src="https://cdn.jsdelivr.net/gh/mazhenren/impulsewave@gh-pages/images/notes/px-20210927-2347/01.jpg" alt="图1" width="1168" height="1250" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/impulsewave/images/notes/px-20210927-2347/01.jpg'"></p><p><img src="https://cdn.jsdelivr.net/gh/mazhenren/impulsewave@gh-pages/images/notes/px-20210927-2347/02.jpg" alt="图2" width="618" height="600" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/impulsewave/images/notes/px-20210927-2347/02.jpg'"></p>]]>
-    </content>
-    <id>https://mazhenren.github.io/impulsewave/plants/aaa42fed/</id>
-    <link href="https://mazhenren.github.io/impulsewave/plants/aaa42fed/"/>
-    <published>2021-09-27T15:47:00.000Z</published>
-    <summary>黄金周线两次在三分之一阻速线受阻，下跌浪形为楔形、MACD 出现底背离迹象，判断可能已经止跌，大概率横向扩张。</summary>
-    <title>陈皮梨汤 · 黄金技术分析：周线楔形止跌</title>
-    <updated>2026-11-28T16:09:17.244Z</updated>
+    <updated>2026-11-28T17:40:12.256Z</updated>
   </entry>
   <entry>
     <author>
@@ -49,13 +33,298 @@
     </author>
     <category term="交易笔记" scheme="https://mazhenren.github.io/impulsewave/categories/%E4%BA%A4%E6%98%93%E7%AC%94%E8%AE%B0/"/>
     <content>
-      <![CDATA[<p>股票（ETF）/ 外汇 / 大宗商品 / BTC —— 复盘总结</p><p><strong>原则</strong></p><ul><li>一：不做短线，只做中长线</li><li>二：不赌消息，不满仓</li><li>三：稳健盈利，快乐投机</li></ul><p>本人笔记中所谓的点位区间只是基于技术分析手段计算出来的概率较大的变轨点，并不意味着一定会变轨。</p><p>投机是一个概率游戏，仓位管理很重要。</p><p>交易品种，可在主页点击搜索按钮进行搜索。</p><h2 id="股票-ETF"><a href="#股票-ETF" class="headerlink" title="股票 / ETF"></a>股票 / ETF</h2><ul><li>上证指数（指数分析）</li><li>华宝油气LOF（已清仓）</li><li>中概互联<ul><li>中概互联ETF（513050）（已清仓）</li><li>中概互联KWEB.US</li></ul></li><li>环保ETF（已清仓）</li><li>全指金融（指数分析）<ul><li>金融地产ETF（159940）（已清仓）</li></ul></li><li>传媒ETF（已清仓）</li><li>医药ETF / 创新药ETF</li><li>医疗ETF</li><li>恒生医疗ETF（已清仓）</li><li>信息ETF（已清仓）</li><li>中证酒指数（指数分析）<ul><li>酒ETF</li><li>贵州茅台</li></ul></li><li>券商ETF（已清仓）</li><li>证券保险ETF（512070）</li><li>中证1000指数（指数分析）<ul><li>中证1000增强ETF（159677）（已清仓）</li><li>中证1000ETF（159845）（已清仓）</li></ul></li><li>恒生指数（指数分析）<ul><li>盈富基金（代码02800或82800）＝国内的恒生ETF</li><li>iShares MSCI 香港ETF（EWH.US）（已清仓）</li></ul></li><li>恒瑞医药（已清仓）</li><li>百济神州（BGNE.US）</li><li>阿里巴巴</li><li>小米集团（已清仓）</li><li>拼多多</li><li>比亚迪</li><li>五粮液（已清仓）</li><li>万科</li><li>滴滴</li><li>京东</li><li>京东健康（已清仓）</li><li>京东物流（已清仓）</li><li>美团</li><li>牧原股份（已清仓）</li><li>顺鑫农业（已清仓）</li><li>华海药业（已清仓）</li><li>微创医疗（已清仓）</li><li>通策医疗（已清仓）</li><li>药明康德</li><li>迈瑞医疗</li><li>药明生物（已清仓）</li><li>腾讯控股</li><li>宁德时代</li><li>中国移动</li><li>中国石油（已清仓）</li><li>中国海洋石油</li><li>中国平安</li><li>伊利股份</li><li>重庆啤酒</li><li>泡泡玛特</li><li>科伦药业（已清仓）</li><li>化工行业（指数分析）<ul><li>万华化学</li><li>荣盛石化</li><li>恒力石化</li><li>恒逸石化</li></ul></li><li>中证新能源指数（指数分析）<ul><li>电池ETF</li></ul></li><li>内地消费（指数分析）<ul><li>消费ETF</li></ul></li><li>半导体ETF（已清仓）</li><li>芯片ETF（已清仓）</li><li>中芯国际（已清仓）</li><li>中证银行指数（指数分析）<ul><li>招商银行</li><li>邮储银行</li></ul></li><li>科创板（指数分析）<ul><li>科创50ETF（已清仓）</li><li>SSE Star Market 50 Index ETF（科创板50ETF KSTR.US）（已清仓）</li></ul></li><li>养老产业（指数分析）<ul><li>养老ETF（已清仓）</li></ul></li><li>红利指数（指数分析）<ul><li>100红利ETF（515100）</li><li>红利低波动ETF（563020）</li><li>恒生高股息ETF（513690）</li><li>中证红利ETF（已清仓）</li><li>GX恒生高股息率ETF（03110）（已清仓）</li></ul></li><li>中证500（指数分析）<ul><li>500增强ETF（561550）</li><li>中证500ETF（510500）</li><li>中证500ETF - 德银嘉实（ASHS.US）（已清仓）</li></ul></li><li>沪深300（指数分析）<ul><li>300增强ETF（561990）</li><li>沪深300ETF - 德银嘉实（ASHR.US）</li></ul></li><li>上证50（指数分析）<ul><li>上证50ETF</li></ul></li><li>FTSE China50 Index（指数分析见：新华富时A50股指期货的分析）<ul><li>iShares中国大盘股ETF（FXI.US）</li></ul></li><li>标普500ETF（VOO.US）</li><li>纳斯达克ETF（QQQ.US）</li><li>特斯拉（TSLA）</li><li>卡夫亨氏（KHC）</li><li>可口可乐（KO）</li><li>伯克希尔B（BRK）</li><li>liberty siriusXM series A（LSXMA.US）（已合并到siri公司，已清仓）</li><li>sirius XM（SIRI.US）（已清仓）</li><li>中国ETF（MCHI.US）（已清仓）</li><li>10年中国国债ETF（511260）</li><li>30年中国国债ETF（511090）</li><li>国债ETF平安（511020）</li><li>国开债ETF平安（159651）</li><li>美国抗通货膨胀债券（TIP）</li><li>长期美债ETF<ul><li>美国延期国债 ETF-Vanguard（EDV）</li><li>20年期以上美国国债（TLT）</li></ul></li><li>短期美债ETF<ul><li>嘉信短期美国国债 ETF（SCHO.US）</li><li>领航短期美国国债 ETF（VGSH.US）</li><li>短期抗通膨债券 ETF-Vanguard（VTIP.US）</li></ul></li><li>ARK 基金<ul><li>ARK创新ETF（ARKK.US）（已清仓）</li><li>ARK生物基因科技进化ETF（ARKG.US）（已清仓）</li><li>ARK自动驾驶与机器人ETF（ARKQ.US）（已清仓）</li><li>ARK下一代互联网ETF（ARKW.US）（已清仓）</li></ul></li><li>大宗商品ETF：iShares标普GSCI商品指数信托ETF（GSG.US）</li><li>美国不动产信托指数 ETF-Vanguard（VNQ.US）（已清仓）</li><li>美国消费：美国日常消费精选ETF（XLP.US）</li><li>美国医药医疗：医疗保健精选行业指数ETF（XLV.US）</li><li>美国能源：能源指数ETF（XLE.US）</li><li>联合健康</li><li>诺和诺德</li><li>比特币基金（FBTC.US）（已清仓）</li><li>华夏基金华润有巢reits（已清仓）</li><li>豆粕ETF</li></ul><h2 id="期货-期权"><a href="#期货-期权" class="headerlink" title="期货 / 期权"></a>期货 / 期权</h2><p><strong>外盘</strong></p><ul><li>黄金</li><li>白银</li><li>原油</li><li>伦铜</li><li>铁矿石</li><li>BTC</li><li>2年美债期货</li><li>10年美债期货</li><li>30年美债期货</li><li>DAX股指期货（德国）</li><li>恒生股指期货</li><li>标普500股指期货</li><li>纳斯达克股指期货</li><li>罗素2000股指期货</li><li>道琼斯股指期货</li><li>新华富时A50股指期货</li><li>瘦肉猪</li><li>小麦</li><li>豆粕</li></ul><p><strong>内盘（内盘期货已全部清仓，退出国内期货投资）</strong></p><ul><li>生猪</li><li>玉米</li><li>铁矿石（走势结构跟国际铁矿石一样）</li><li>玻璃</li><li>甲醇</li><li>棕榈油</li></ul><h2 id="汇率"><a href="#汇率" class="headerlink" title="汇率"></a>汇率</h2><ul><li>欧元兑美元</li><li>美元兑日元</li></ul>]]>
+      <![CDATA[<p>星球已经没法玩了，先加群<br>已加的略过</p><p><img src="https://cdn.jsdelivr.net/gh/mazhenren/impulsewave@gh-pages/images/planet/102169/20261027_0722_55521581522128130_01.jpg" alt="图1" width="1080" height="1542" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/impulsewave/images/planet/102169/20261027_0722_55521581522128130_01.jpg'"></p>]]>
     </content>
-    <id>https://mazhenren.github.io/impulsewave/plants/d6fc5a13/</id>
-    <link href="https://mazhenren.github.io/impulsewave/plants/d6fc5a13/"/>
-    <published>2021-09-27T14:51:00.000Z</published>
-    <summary>个人交易品种清单与三条原则：不做短线只做中长线、不赌消息不满仓、稳健盈利快乐投机。覆盖股票与 ETF、期货期权、汇率，并标注了已清仓品种。</summary>
-    <title>陈皮梨汤 · 交易品种清单</title>
-    <updated>2026-11-28T16:09:17.244Z</updated>
+    <id>https://mazhenren.github.io/impulsewave/plants/962b1c1e/</id>
+    <link href="https://mazhenren.github.io/impulsewave/plants/962b1c1e/"/>
+    <published>2026-10-26T23:22:00.000Z</published>
+    <summary>星球已经没法玩了，先加群 已加的略过</summary>
+    <title>星球已经没法玩了，先加群</title>
+    <updated>2026-11-28T17:40:12.309Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>薛定谔</name>
+    </author>
+    <category term="交易笔记" scheme="https://mazhenren.github.io/impulsewave/categories/%E4%BA%A4%E6%98%93%E7%AC%94%E8%AE%B0/"/>
+    <category term="交易感悟" scheme="https://mazhenren.github.io/impulsewave/tags/%E4%BA%A4%E6%98%93%E6%84%9F%E6%82%9F/"/>
+    <content>
+      <![CDATA[<p>熬不住，就别赚这个钱</p><p>1、认知<br>孩子是个很神奇的东西，是我唯一愿意无条件负担的负债，是真正的吞金兽。这话不能跟没孩子的人争论，因为见过猪跑不一定能知道猪肉的味道。</p><p>世间有两件事最难，一是把你的想法塞进别人的脑袋，二是把别人口袋里的钱转移到你的口袋。</p><p>第一件不强求，志同道合者不用太多。第二件靠金融市场来实现，乌合之众越多，赚钱就越容易。</p><p>2、安静<br>赵子发有一首词《阮郎归》：</p><p>马蹄踏月响空山。梅生烟壑寒。水妃去后泪痕干。天风吹珮兰。纫香久，怕花残。与君聊据鞍。一枝欲寄北人看。如今行路难。</p><p>我最喜欢的是第一句：马蹄踏月响空山。</p><p>七个字，一匹马，一个人，一轮月，一座空山。夜已经深了，旅人还在赶路，马蹄敲在山石上，达达作响，声音在空山里荡开，传得很远。</p><p>做投资的，大多是独行者。你买入的时候，身边往往没有人认同；你持有的时候，股价磨来磨去，旁人都劝你早点出来；你卖出的时候，又有人说你卖早了。</p><p>众声喧哗，最后做决定的是你一个人，承担结果的也是你一个人。</p><p>很多人受不了这份孤独。仓位稍微重一点，夜里就睡不着，半夜爬起来看盘。下跌的时候，到处找人问，找文章看，只为听到一句和自己持仓一致的观点。这到底是因为看多才持有股票，还是因为持有股票而到处找看多的理由呢？</p><p>在我看来，路上虽然无人同行，但并非一无所有。天上有月亮，胯下有马，耳边有蹄声作伴。夜再长，路再难，也并不孤独。</p><p>我喜欢这份独有的安静。</p><p>3、自由与速度<br>股债平衡策略，是最基础的资产配置。做不好的原因，大多都是太急了，自由散漫。<br>走路是最自由的出行方式。想走就走，想停就停，想拐进哪条小巷就拐进哪条小巷，没有红绿灯管你，也没有时刻表催你。<br>换成自行车，自由就打了折扣。泥泞的土路骑不了，陡峭的山坡爬不动，你得挑路走。<br>再换成汽车，自由又少了一截。只能在公路上跑，要守交规，红灯停绿灯行，走错了不能原地调头，得绕很远才回得来。<br>到了飞机，自由几乎归零。几点起飞不由你定，你得提前赶到机场等它。天气不好，它说不飞就不飞，你在候机楼里骂街也没有用。<br>可人们还是抢着坐飞机。因为它的速度最快。<br>这背后的规律是，速度和自由是一对交换关系。你要速度，就得交出自由；你想要完全的自由，就得接受慢。天下没有又快又自由的好事。<br>投资中也是一样的。<br>市场底部震荡时，账户持仓惨兮兮的，周围全是坏消息，每天都是折磨。很多人受不了，割肉离场，理由听上去也很充分，先出来避一避，等好了再回来。<br>这就好比坐广州飞北京的航班，飞机晚点了，迟迟不起飞。有人一怒之下下了飞机，说我自己走。<br>短期看，他确实赢了。两条腿往北走，每走一步都比飞机上的人更接近北京。飞机上的人原地不动，他却在前进。<br>可飞机晚点，通常也就几个小时，再倒霉也就一两天，它终究是要起飞的，一旦起飞，几个小时就到。靠两条腿走，几千公里的路，一天走三十公里，也得走上几个月。<br>短期占优的选择，放在长时间尺度里往往是错的。<br>为什么大多数人熬不住？<br>因为他们把自由度当成了目标本身。想什么时候走就什么时候走，想怎么走就怎么走，这种感觉确实痛快。可投资的终极目标不是痛快，是抵达。为了抵达，你得把一部分自由交出去，交给趋势，交给时间，交给那些你控制不了的东西。<br>趋势什么时候来，什么时候走，不是我们说了算的。我们只是乘客。乘客的权利是选择坐哪趟航班，而不是指挥机长几点起飞。<br>很多人在市场里活得痛苦，根源就在这里。他们想要飞机的速度，又想要步行的自由。涨了想参与，跌了想躲开，调整想回避，主升想满仓。所有的好事都想占全，结果只能是在反复的进出中把本金磨光。<br>当然，等待是有前提的，不是买了任何东西都该死扛。下飞机步行的人之所以可笑，是因为他本来坐在一趟终究会飞的航班上。如果这趟航班压根取消了，目的地也去错了，那越能熬，输得越惨。<br>资产配置策略，就是寻找下跌空间有限，上涨空间不确定的品种，长期配置，等待一波爆发。</p>]]>
+    </content>
+    <id>https://mazhenren.github.io/impulsewave/plants/dddf61e4/</id>
+    <link href="https://mazhenren.github.io/impulsewave/plants/dddf61e4/"/>
+    <published>2026-10-25T07:49:00.000Z</published>
+    <summary>熬不住，就别赚这个钱 1、认知 孩子是个很神奇的东西，是我唯一愿意无条件负担的负债，是真正的吞金兽。这话不能跟没孩子的人争论，因为见过猪跑不一定能知道猪肉的味道。 世间有两件事最难，一是把你的想法塞进</summary>
+    <title>熬不住，就别赚这个钱</title>
+    <updated>2026-11-28T17:40:12.309Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>薛定谔</name>
+    </author>
+    <category term="交易笔记" scheme="https://mazhenren.github.io/impulsewave/categories/%E4%BA%A4%E6%98%93%E7%AC%94%E8%AE%B0/"/>
+    <category term="上证指数" scheme="https://mazhenren.github.io/impulsewave/tags/%E4%B8%8A%E8%AF%81%E6%8C%87%E6%95%B0/"/>
+    <content>
+      <![CDATA[<p><strong>2026.10.20｜上证指数技术分析</strong></p><p>上证调整未完：一场被误读的下跌</p><p>一、方向盘在谁手里</p><p>每逢外围一有动静，A股就跟着晃，乍看每次都能对上。于是有了那句解气的话：A股跟跌不跟涨。情绪上痛快，逻辑上站不住。</p><p>真问题只有一个：方向盘，究竟在谁手里？要回答它，得先把这段走势拆开。</p><p>二、调整浪级别分解</p><p>A浪，自4258.86下行至3741.11，级别55waves，跌进模型计算的最小回调位与理想回调位之间：3625-3790。</p><p>B浪，自3741.11反弹至3995.18，三浪反弹，级别未计算。</p><p>C浪，自3995.18下行至3674.82，级别89waves。模型计算五浪目标区间3736-3656。</p><p>级别、目标，拼成一组完整坐标。坐标立住了，问题只剩一个：目标与形态，自不自洽。</p><p>三、价格与结构的错位</p><p>C浪已跌进模型计算的五浪目标区3736-3656，按价位算，到位了，因此判定为五浪，但目视结构为三浪。线索指向一个结论：C浪还没走完。</p><p>那么，是什么在推动结构走完？</p><p>答案在市场自己身上，价格可以先到，结构必须走完。</p><p>四、潮水退去之前：看船，还是看潮</p><p>谁在掌舵？外围只负责开场，剧本写在结构里。它扰动短期情绪与节奏，改不了走势方向。</p><p>浪型、目标位合起来看，上证的调整还没走完。路径也清楚：C浪先小幅反弹，反弹之后继续向下。</p><p>潮水退去的时候，海岸线不会因为远处驶过一条船，就改变自己的形状。它只回应潮汐本身的力量。</p><p>那么，当价格再一次靠近那条线，我们该看的，是船，还是潮？</p><p><img src="https://cdn.jsdelivr.net/gh/mazhenren/impulsewave@gh-pages/images/planet/102167/20261020_2203_14425411852811282_01.jpg" alt="图1" width="937" height="876" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/impulsewave/images/planet/102167/20261020_2203_14425411852811282_01.jpg'"></p>]]>
+    </content>
+    <id>https://mazhenren.github.io/impulsewave/plants/dc8fa99e/</id>
+    <link href="https://mazhenren.github.io/impulsewave/plants/dc8fa99e/"/>
+    <published>2026-10-20T14:03:00.000Z</published>
+    <summary>2026.10.20｜上证指数技术分析 上证调整未完：一场被误读的下跌 一、方向盘在谁手里 每逢外围一有动静，A股就跟着晃，乍看每次都能对上。于是有了那句解气的话：A股跟跌不跟涨。情绪上痛快，逻辑上站</summary>
+    <title>2026.10.20｜上证指数技术分析</title>
+    <updated>2026-11-28T17:40:12.309Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>薛定谔</name>
+    </author>
+    <category term="交易笔记" scheme="https://mazhenren.github.io/impulsewave/categories/%E4%BA%A4%E6%98%93%E7%AC%94%E8%AE%B0/"/>
+    <content>
+      <![CDATA[<p>星球已经没法玩了，先加群吧</p><p><img src="https://cdn.jsdelivr.net/gh/mazhenren/impulsewave@gh-pages/images/planet/102166/20261016_1234_55521558224154220_01.jpg" alt="图1" width="1080" height="1542" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/impulsewave/images/planet/102166/20261016_1234_55521558224154220_01.jpg'"></p>]]>
+    </content>
+    <id>https://mazhenren.github.io/impulsewave/plants/1f8e8a5a/</id>
+    <link href="https://mazhenren.github.io/impulsewave/plants/1f8e8a5a/"/>
+    <published>2026-10-16T04:34:00.000Z</published>
+    <summary>星球已经没法玩了，先加群吧</summary>
+    <title>星球已经没法玩了，先加群吧</title>
+    <updated>2026-11-28T17:40:12.309Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>薛定谔</name>
+    </author>
+    <category term="交易笔记" scheme="https://mazhenren.github.io/impulsewave/categories/%E4%BA%A4%E6%98%93%E7%AC%94%E8%AE%B0/"/>
+    <category term="黄金" scheme="https://mazhenren.github.io/impulsewave/tags/%E9%BB%84%E9%87%91/"/>
+    <content>
+      <![CDATA[<p>2026.10.15</p><p><strong>黄金技术分析</strong><br><strong>抛物线的尽头：黄金4755的坠落与利率宿命的回归</strong></p><p>乱世藏金。这是刻在人类记忆里最深的信条之一。可2026年的这个夏秋之交，黄金恰恰在战火最旺的时候坠落。真正压住它的，从来不是枪炮，而是一句话——那句话，唤醒了它暂时遗忘的引力。</p><p>杰克逊霍尔。2026年8月28日，北京时间深夜。</p><p>怀俄明州的群山，把一个山谷围成了一口深井。每年盛夏，全球的央行行长都会聚到这里，在一张讲台前，说一些看似温和的话。</p><p>那天夜里，山谷很安静。</p><p>然后讲台上的人开口了。美联储主席凯文·沃什没有说加息，也没有说降息。他只是把2%的通胀目标重新念了一遍——坚定，且固定。而对几天前财政部刚刚宣布的国债回购扩容，他只字未提。</p><p>回音还没散尽，盘面已经天翻地覆。</p><p><strong>一、天平的倾斜：信用与利率的拉锯</strong></p><p>黄金从来不只是一块金属。它是一张收据，记录着人类对信用货币的每一次怀疑。</p><p>2026年，这张收据的正面写着40万亿，背面写着5.7。</p><p>1月末，现货黄金在三个交易日内接连突破5300、5500美元，一度逼近5600美元关口，COMEX期金最高触及5626.8美元，加冕为王。此后半年，自峰值计，它最深回撤近三成。</p><p>把它推上神坛的，和把它拽下地面的，本是同一双手的两面。</p><p>一只手叫信用。上半年，全球央行仍在买金——二季度净增持289吨，同比增长62%，为近四年最高季度购金量；中国央行连续二十个月加仓，二季度单季增持33吨，创下2023年四季度以来最大单季规模；欧洲央行报告确认，2025年底各国储备里，黄金的占比（27%）已经第一次盖过了美债（22%）——这是1996年以来的头一遭。8月中旬，美国联邦政府的债务规模，正式越过40万亿美元。桥水的达利欧写下判词：卖掉债券，买入黄金。这不是一个交易员的判断，这是一个时代的低语。去美元化，早已不是边缘的论调，而是写进央行账本里的现实。</p><p>另一只手叫利率。美联储在连续五次按兵不动后掉头，转鹰。6月的点阵图里，过半票委已为年内加息背书。而无息黄金的宿命杠杆，在入秋后彻底显形：10月上旬，10年期美债收益率摸上5.3%，30年期冲破5.7%，双双创下2002年以来的新高；美元指数站上102，逼近一年半高位。当无风险利率抬升，持有黄金的机会成本，便如地心引力，一寸一寸，把它往地面上拉。</p><p>一只手向上托，一只手向下按。</p><p>这就是宿命。方向，从不由黄金自己决定。</p><p><strong>二、引信与火药：杰克逊霍尔之后</strong></p><p>8月的火药，其实早已铺好。</p><p>8月7日，美国非农数据爆冷——7月新增就业意外减少2.3万人，而市场预期是增加8万以上；5月与6月的数据，还被合计下修了10.3万。这一刀，切断了短期内加息的念想。降息交易卷土重来，金价自6月末4000美元下方的坑底起步，8月首周录得年内最大周度涨幅。</p><p>8月19日，美国财政部宣布，将10至30年期国债的单次流动性支持回购规模扩大一倍，由20亿美元提高到至少40亿美元。市场把它读成了一个信号：财政部要亲自下场，压住长端利率。于是有人开始欢呼——变相宽松，来了。金价当日暴涨4.36%，盘中连破4400、4500两道关口。此后不到一周，4500、4600接连易手。8月25日，COMEX黄金盘中冲上4755美元。</p><p>抛物线，抵达了顶点。</p><p>两天后的杰克逊霍尔，沃什把那点侥幸，彻底吹散。他通篇只谈通胀：通胀仍然过高，物价数据令人担忧，在”确信潜在通胀正以清晰、足够快的速度迈向2%”之前，”还有工作要做”。而对财政部那笔回购、对40万亿美元的债务、对狂飙的长端收益率——他一个字都没有说。这份沉默，被市场读出了最响亮的潜台词：回购只是财政部的债务管理，与货币宽松无关；美联储不为财政问题兜底。他没有否认市场的叙事，他只是拒绝为它背书——而拒绝背书，就是证伪。</p><p>一句话，一个世界。市场此前赖以生存的那套叙事——“财政宽松、央行配合、降息在途”——被当场拆掉了地基。利率期货的定价一夜逆转：9月加息的概率从三成半，跳到近六成；年内再加息的押注全面升温，到10月中旬，市场对12月加息的定价已逼近九成。金价单日暴跌近3%，失守4500。</p><p>这不是意外。这是账，早晚要还的账。</p><p><strong>三、浪的签名：a-b-c 与4755的天花板</strong></p><p>技术形态，从来不是宿命的对手，而是宿命的签名。</p><p>把K线拉长。6月26日，黄金盘中下探3942美元的年内低点，当周构筑的次低点落在3963一线——反弹自此展开。走势一波三折，模型计算显示，它是一轮标准的三浪反弹。</p><p>a浪，级别13waves，内部三浪结构，涨到模型测算极限位4251.6附近，旋即歇火——像一句话说到一半，忽然停住。b浪回落之后，c浪展开。c浪级别89waves，内部五浪结构，模型给出的目标区间4637-4845，行情最终冲到4755。4755，就是那道天花板。</p><p>此后的一切，都是形态的自我完成。</p><p>宏观点燃了引信，而浪型，早已定好了弹道。</p><p><strong>四、同级对垒：两段89waves的对峙</strong></p><p>可如果把两段波段并排放在一起，事情忽然变得不那么一边倒了。</p><p>向上的一段，从3963到4755：级别89waves，五浪结构，一口气推进了792点，涨幅约两成。</p><p>向下的一段，从4755到4091.2：级别同样是89waves；结构，同样是五浪。它退回了663.8点——而10月14日盘中下探的4073，已经刺进这个段落的低点之下，浪型是否延伸，尚待市场作答。</p><p>级别相同，路数相同，唯有空间，差了128点。</p><p>多头的这一程，长了那么一截。</p><p>这意味着什么？意味着这是一次回撤，而不是一次反攻。</p><p>空头没有赢。它只是赢回了大部分，却没有赢到底。</p><p>当然，你也可以说，空头还在蓄力，未必急于一时。但至少在这一回合里，数字摆在这儿：同级别的对抗中，它落了下风。</p><p><strong>五、分水岭：4000的凝视</strong></p><p>可真正让这段回撤如此之深的，不是空头的力量，而是利率的重力。</p><p>9月16日，美联储三年来首次加息，25个基点，12票全票通过。点阵图显示，18位官员中有12位预计年内还将加息一次。进入10月，中东局势把布伦特油价顶上百元之巅，通胀的火，越烧越旺。10月14日，9月CPI同比3.7%，又一次超出预期——金价应声跌破4100，盘中最低4091.2。</p><p>到这一步，因果链终于闭合：中东冲突推高油价，油价推高通胀，通胀逼出加息，加息的引力，把黄金从抛物线的顶点，拉回了地面。</p><p>本来利好黄金的地缘风险，反而成了压垮它的最后一根稻草。战火之中，避险失灵——这是本轮下跌最深的悖论。</p><p>但确认之后，需要消解。</p><p>这不是逻辑的崩塌，而是利率的压制。央行还在买金，三季度黄金ETF净流入创下310亿美元的历史纪录；4000美元下方，配置型资金的买盘依然坚实。而同级别的两段波段已经给出暗示：空头的力量，并不比多头更强。</p><p>真正的问题，从来不是”黄金还值不值得拿”，而是”此刻是不是入场的时候”。</p><p><img src="https://cdn.jsdelivr.net/gh/mazhenren/impulsewave@gh-pages/images/planet/102165/20261015_2319_14425441858425842_01.jpg" alt="图1" width="1600" height="977" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/impulsewave/images/planet/102165/20261015_2319_14425441858425842_01.jpg'"></p>]]>
+    </content>
+    <id>https://mazhenren.github.io/impulsewave/plants/3c3834b5/</id>
+    <link href="https://mazhenren.github.io/impulsewave/plants/3c3834b5/"/>
+    <published>2026-10-15T15:19:00.000Z</published>
+    <summary>黄金技术分析 抛物线的尽头：黄金4755的坠落与利率宿命的回归 乱世藏金。这是刻在人类记忆里最深的信条之一。可2026年的这个夏秋之交，黄金恰恰在战火最旺的时候坠落。真正压住它的，从来不是枪炮，而是一</summary>
+    <title>黄金技术分析</title>
+    <updated>2026-11-28T17:40:12.309Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>薛定谔</name>
+    </author>
+    <category term="交易笔记" scheme="https://mazhenren.github.io/impulsewave/categories/%E4%BA%A4%E6%98%93%E7%AC%94%E8%AE%B0/"/>
+    <content>
+      <![CDATA[<p>又到拼耐心和定力的时候了</p>]]>
+    </content>
+    <id>https://mazhenren.github.io/impulsewave/plants/3052900/</id>
+    <link href="https://mazhenren.github.io/impulsewave/plants/3052900/"/>
+    <published>2026-10-13T04:32:00.000Z</published>
+    <summary>又到拼耐心和定力的时候了</summary>
+    <title>又到拼耐心和定力的时候了</title>
+    <updated>2026-11-28T17:40:12.309Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>薛定谔</name>
+    </author>
+    <category term="交易笔记" scheme="https://mazhenren.github.io/impulsewave/categories/%E4%BA%A4%E6%98%93%E7%AC%94%E8%AE%B0/"/>
+    <category term="红利指数" scheme="https://mazhenren.github.io/impulsewave/tags/%E7%BA%A2%E5%88%A9%E6%8C%87%E6%95%B0/"/>
+    <category term="沪深300ETF" scheme="https://mazhenren.github.io/impulsewave/tags/%E6%B2%AA%E6%B7%B1300ETF/"/>
+    <content>
+      <![CDATA[<p>过去五年，沪深300全收益年化约 -0.19%，但中证红利全收益年化超 11%。买‘低市净率、低市盈率’，分红高的便宜货就是能跑赢大盘，价值投资在A股港股依然有效。 ​​​</p>]]>
+    </content>
+    <id>https://mazhenren.github.io/impulsewave/plants/ac199d8c/</id>
+    <link href="https://mazhenren.github.io/impulsewave/plants/ac199d8c/"/>
+    <published>2026-10-08T01:55:00.000Z</published>
+    <summary>过去五年，沪深300全收益年化约 -0.19%，但中证红利全收益年化超 11%。买‘低市净率、低市盈率’，分红高的便宜货就是能跑赢大盘，价值投资在A股港股依然有效。 ​​​</summary>
+    <title>过去五年，沪深300全收益年化约 -0.19%，</title>
+    <updated>2026-11-28T17:40:12.309Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>薛定谔</name>
+    </author>
+    <category term="交易笔记" scheme="https://mazhenren.github.io/impulsewave/categories/%E4%BA%A4%E6%98%93%E7%AC%94%E8%AE%B0/"/>
+    <category term="黄金" scheme="https://mazhenren.github.io/impulsewave/tags/%E9%BB%84%E9%87%91/"/>
+    <category term="标普500" scheme="https://mazhenren.github.io/impulsewave/tags/%E6%A0%87%E6%99%AE500/"/>
+    <category term="长期美债" scheme="https://mazhenren.github.io/impulsewave/tags/%E9%95%BF%E6%9C%9F%E7%BE%8E%E5%80%BA/"/>
+    <content>
+      <![CDATA[<p>2026.10.07</p>]]>
+    </content>
+    <id>https://mazhenren.github.io/impulsewave/plants/c21109e4/</id>
+    <link href="https://mazhenren.github.io/impulsewave/plants/c21109e4/"/>
+    <published>2026-10-07T12:27:00.000Z</published>
+    <summary>星球动态</summary>
+    <title>动态 2026-10-07</title>
+    <updated>2026-11-28T17:40:12.309Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>薛定谔</name>
+    </author>
+    <category term="交易笔记" scheme="https://mazhenren.github.io/impulsewave/categories/%E4%BA%A4%E6%98%93%E7%AC%94%E8%AE%B0/"/>
+    <content>
+      <![CDATA[<h1 id="疯了吧你们，有杠杆还梭哈。没看…"><a href="#疯了吧你们，有杠杆还梭哈。没看…" class="headerlink" title="疯了吧你们，有杠杆还梭哈。没看…"></a>疯了吧你们，有杠杆还梭哈。没看…</h1><p>【问】真人 我也快爆仓了 需要真人指点迷津 按技术面后续怎么操作为好</p><p>【答】疯了吧你们，有杠杆还梭哈。没看我给的仓位指引?<br>现在没有办法了。长期大概率张，但短期预测太难了。黄金高位宽幅震荡死的就是高杠杆高仓位的。。</p>]]>
+    </content>
+    <id>https://mazhenren.github.io/impulsewave/plants/6ccbc0b8/</id>
+    <link href="https://mazhenren.github.io/impulsewave/plants/6ccbc0b8/"/>
+    <published>2026-10-07T12:26:00.000Z</published>
+    <summary>疯了吧你们，有杠杆还梭哈。没看... 【问】真人 我也快爆仓了 需要真人指点迷津 按技术面后续怎么操作为好 【答】疯了吧你们，有杠杆还梭哈。没看我给的仓位指引? 现在没有办法了。长期大概率张，但短期预</summary>
+    <title>【问】真人 我也快爆仓了 需要真人指点迷津 按技</title>
+    <updated>2026-11-28T17:40:12.309Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>薛定谔</name>
+    </author>
+    <category term="交易笔记" scheme="https://mazhenren.github.io/impulsewave/categories/%E4%BA%A4%E6%98%93%E7%AC%94%E8%AE%B0/"/>
+    <content>
+      <![CDATA[<h1 id="你梭哈了"><a href="#你梭哈了" class="headerlink" title="你梭哈了?"></a>你梭哈了?</h1><p>【问】真人 跟单黄金 当下资金压力骤增 望指条明路</p><p>【答】你梭哈了?</p>]]>
+    </content>
+    <id>https://mazhenren.github.io/impulsewave/plants/f0bd15d1/</id>
+    <link href="https://mazhenren.github.io/impulsewave/plants/f0bd15d1/"/>
+    <published>2026-09-30T06:17:00.000Z</published>
+    <summary>你梭哈了? 【问】真人 跟单黄金 当下资金压力骤增 望指条明路 【答】你梭哈了?</summary>
+    <title>【问】真人 跟单黄金 当下资金压力骤增 望指条明</title>
+    <updated>2026-11-28T17:40:12.309Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>薛定谔</name>
+    </author>
+    <category term="交易笔记" scheme="https://mazhenren.github.io/impulsewave/categories/%E4%BA%A4%E6%98%93%E7%AC%94%E8%AE%B0/"/>
+    <category term="交易感悟" scheme="https://mazhenren.github.io/impulsewave/tags/%E4%BA%A4%E6%98%93%E6%84%9F%E6%82%9F/"/>
+    <content>
+      <![CDATA[<p>近期科创指数大幅下跌，前期的热门科技股跌幅尤其明显。</p><p>其实从2026年7月开始，科技成长板块就已经进入持续下跌通道。这一轮下跌不是普通的阶段性回调，而是大规模估值泡沫的瓦解，同时伴随着基本面的过热修正。这是一轮大周期的去泡沫、大级别调整，后续的跌幅和持续时间，大概率会创下历史纪录。</p><p>随着科技泡沫瓦解，市场存量资金开始重新配置，整体市场风格，正在从成长股系统性切换到价值股。低估值资产即将迎来系统性的估值修复，低估值投资的时代，已经到来。</p><p>全球市场里，成长资产和价值资产，一直在争夺存量资金。行情向好时，市场共识集中在成长赛道，资金就会持续涌入成长板块，价值板块则会持续被抽血。即便价值企业估值处在历史低位，也很难上涨，甚至会持续走弱。这不是价值股基本面变差，而是资金被成长赛道挤占导致的结果。</p><p>而这个资金博弈的逻辑是双向可逆的。一旦成长板块估值泡沫破裂，趋势就会完全反转。投资者会主动降低高估值成长股的仓位，从成长板块流出的资金，会转向长期被资金冷落、估值深度折价，同时盈利和现金流更稳定的低估值价值资产。</p><p>这是全球股市几百年来的规律。资金回流带动价值股修复，之前被长期压制的估值，会随着资金流入和市场风险偏好的改变，推动价值股领跑市场。从2026年7月开始的价值股崛起、低估值板块逆势上涨，不是短期行情，而是资金迁徙带来的长周期、系统性变化。</p><p>我们可以参考历史案例。美股1972年的漂亮50，是当时的核心成长标的，估值被炒到极致。1972年泡沫破裂后，资金大规模撤离高估值成长股，流向能源、工业、银行等低估值价值资产，开启了美股十余年的价值投资行情。</p><p>2000年美股互联网泡沫破裂后，资金同样撤离高位科技股，转向消费、能源、公用事业等低估值板块，彻底扭转了成长长期强于价值的格局，价值指数持续跑赢成长指数。</p><p>再看A股，2015年杠杆牛泡沫破裂后，传统消费板块崛起，茅台等白酒板块走出了长周期的估值修复行情，而后期消费板块泡沫破裂后，也进入了调整阶段。</p><p>这些案例的底层逻辑都是一致的：成长板块大规模泡沫破裂后，会释放大量存量资金；资金出于避险和性价比考量，流向长期低估的优质资产，最终形成价值主导的市场风格。</p><p>这套市场规律，接下来也会在A股市场重新上演。</p>]]>
+    </content>
+    <id>https://mazhenren.github.io/impulsewave/plants/c0378d00/</id>
+    <link href="https://mazhenren.github.io/impulsewave/plants/c0378d00/"/>
+    <published>2026-09-30T00:21:00.000Z</published>
+    <summary>近期科创指数大幅下跌，前期的热门科技股跌幅尤其明显。 其实从2026年7月开始，科技成长板块就已经进入持续下跌通道。这一轮下跌不是普通的阶段性回调，而是大规模估值泡沫的瓦解，同时伴随着基本面的过热修正</summary>
+    <title>近期科创指数大幅下跌，前期的热门科技股跌幅尤其明</title>
+    <updated>2026-11-28T17:40:12.309Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>薛定谔</name>
+    </author>
+    <category term="交易笔记" scheme="https://mazhenren.github.io/impulsewave/categories/%E4%BA%A4%E6%98%93%E7%AC%94%E8%AE%B0/"/>
+    <category term="交易感悟" scheme="https://mazhenren.github.io/impulsewave/tags/%E4%BA%A4%E6%98%93%E6%84%9F%E6%82%9F/"/>
+    <content>
+      <![CDATA[<p>夜里挑灯吃面，梦回股票连赢——自嘲</p><p>今天，跌得有点惨烈，创业板和沪深300都破位了，走势非常难看了。</p><p>对这种局面，我们是早有预期的，起码没有动，甚至前期还减仓了。</p><p>美债收益率每天都在新高，最后结果是什么？全球市场是否会因此暴跌一把？</p><p>已经发生的事，也不用多言，投资关注的是未来。未来的投资，主要有三个原则：</p><p>1、牛市拥抱指数，熊市要规避指数，要去配置那些跟指数关系不大的股票。若这是熊市，那领跌的就是AI科技，老登就是抗跌的方向。</p><p>2、指数适合做超跌反弹，千万别追涨。超跌了，跌过头了，有企稳信号，就可以尝试博反弹。</p><p>博反弹，做起来并不容易，因为超跌后，可能继续跌。所以，拿不准的时候，超跌数据没那么极端时，宁可错过，也不做错，不妨多等等。</p><p>3、为寒冬储备粮草。</p><p>如果未来是熊市，可能需要很多粮草，不然拿什么抄底。</p><p>灾年的粮草，都是丰年储备的。行情好的时候，止盈减仓后，要拿钱去买跟股市无关的品种，比如商品，或者债基，都可以。等灾年时，就有粮草了。</p><p>现在最应该去看的是，6月是什么情绪，彼时大家是怎样乐观的。回顾过去，是为了吸取教训。</p><p>不要高估自己的理性。每一个疯狂的决定，在当时都有一套自洽的逻辑。</p><p>晚安~</p>]]>
+    </content>
+    <id>https://mazhenren.github.io/impulsewave/plants/17d1ed97/</id>
+    <link href="https://mazhenren.github.io/impulsewave/plants/17d1ed97/"/>
+    <published>2026-09-28T15:38:00.000Z</published>
+    <summary>夜里挑灯吃面，梦回股票连赢——自嘲 今天，跌得有点惨烈，创业板和沪深300都破位了，走势非常难看了。 对这种局面，我们是早有预期的，起码没有动，甚至前期还减仓了。 美债收益率每天都在新高，最后结果是什</summary>
+    <title>夜里挑灯吃面，梦回股票连赢——自嘲</title>
+    <updated>2026-11-28T17:40:12.309Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>薛定谔</name>
+    </author>
+    <category term="交易笔记" scheme="https://mazhenren.github.io/impulsewave/categories/%E4%BA%A4%E6%98%93%E7%AC%94%E8%AE%B0/"/>
+    <content>
+      <![CDATA[<p>当下a股大盘指数向下的趋向更加严重了，一切的上涨都视为反弹。</p><p>当下管住手，也许是一个最好的选择  ！</p>]]>
+    </content>
+    <id>https://mazhenren.github.io/impulsewave/plants/19664321/</id>
+    <link href="https://mazhenren.github.io/impulsewave/plants/19664321/"/>
+    <published>2026-09-24T02:48:00.000Z</published>
+    <summary>当下a股大盘指数向下的趋向更加严重了，一切的上涨都视为反弹。 当下管住手，也许是一个最好的选择 ！</summary>
+    <title>当下a股大盘指数向下的趋向更加严重了，一切的上涨</title>
+    <updated>2026-11-28T17:40:12.309Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>薛定谔</name>
+    </author>
+    <category term="交易笔记" scheme="https://mazhenren.github.io/impulsewave/categories/%E4%BA%A4%E6%98%93%E7%AC%94%E8%AE%B0/"/>
+    <category term="黄金" scheme="https://mazhenren.github.io/impulsewave/tags/%E9%BB%84%E9%87%91/"/>
+    <content>
+      <![CDATA[<p>很多人估计好奇为啥美股涨了黄金却涨不动，核心原因是美股是创新周期和资本开支的推动，而黄金的核心逻辑是放水和衰退，对应美元信用的长期走弱，但近期美元加息后走势比较强，所以黄金也就横住了。</p>]]>
+    </content>
+    <id>https://mazhenren.github.io/impulsewave/plants/64139c3a/</id>
+    <link href="https://mazhenren.github.io/impulsewave/plants/64139c3a/"/>
+    <published>2026-09-23T09:22:00.000Z</published>
+    <summary>很多人估计好奇为啥美股涨了黄金却涨不动，核心原因是美股是创新周期和资本开支的推动，而黄金的核心逻辑是放水和衰退，对应美元信用的长期走弱，但近期美元加息后走势比较强，所以黄金也就横住了。</summary>
+    <title>很多人估计好奇为啥美股涨了黄金却涨不动，核心原因</title>
+    <updated>2026-11-28T17:40:12.309Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>薛定谔</name>
+    </author>
+    <category term="交易笔记" scheme="https://mazhenren.github.io/impulsewave/categories/%E4%BA%A4%E6%98%93%E7%AC%94%E8%AE%B0/"/>
+    <category term="银行" scheme="https://mazhenren.github.io/impulsewave/tags/%E9%93%B6%E8%A1%8C/"/>
+    <content>
+      <![CDATA[<p>过去银行板块整体低估值，投资者可能只需要思考：要不要买银行。</p><p>但随着银行之间的经营分化越来越明显，真正重要的问题已经变成：</p><p>买哪一家银行？</p><p>银行之间的差别，主要体现在几个方面：</p><p>资产质量<br>ROE稳定性<br>净资产增长速度<br>风险控制能力<br>客户结构和区域经济<br>业务模式和竞争优势<br>分红能力</p><p>电力、高速公路等行业，企业之间的经营差距相对有限，低估值往往是重要优势。</p><p>但银行业不同。一笔严重不良贷款，就可能让一家银行多年无法创造回报。</p><p>所以银行投资的顺序应该是：</p><p>先排除基本面持续恶化的银行，再比较估值和股息。</p><p>先看质地，再看价格。</p>]]>
+    </content>
+    <id>https://mazhenren.github.io/impulsewave/plants/ba301293/</id>
+    <link href="https://mazhenren.github.io/impulsewave/plants/ba301293/"/>
+    <published>2026-09-20T02:18:00.000Z</published>
+    <summary>过去银行板块整体低估值，投资者可能只需要思考：要不要买银行。 但随着银行之间的经营分化越来越明显，真正重要的问题已经变成： 买哪一家银行？ 银行之间的差别，主要体现在几个方面： 资产质量 ROE稳定性</summary>
+    <title>过去银行板块整体低估值，投资者可能只需要思考：要</title>
+    <updated>2026-11-28T17:40:12.309Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>薛定谔</name>
+    </author>
+    <category term="交易笔记" scheme="https://mazhenren.github.io/impulsewave/categories/%E4%BA%A4%E6%98%93%E7%AC%94%E8%AE%B0/"/>
+    <category term="银行" scheme="https://mazhenren.github.io/impulsewave/tags/%E9%93%B6%E8%A1%8C/"/>
+    <content>
+      <![CDATA[<p>有人认为，银行股长期回报主要来自分红，银行之间差别不会太大。</p><p>但A股过去15年的数据并不支持这个结论。</p><p>2010年至2025年：</p><p>低估值组平均年化回报：3.5%<br>中等估值组平均年化回报：5.6%<br>高估值组平均年化回报：7.1%</p>]]>
+    </content>
+    <id>https://mazhenren.github.io/impulsewave/plants/c472c630/</id>
+    <link href="https://mazhenren.github.io/impulsewave/plants/c472c630/"/>
+    <published>2026-09-20T00:46:00.000Z</published>
+    <summary>有人认为，银行股长期回报主要来自分红，银行之间差别不会太大。 但A股过去15年的数据并不支持这个结论。 2010年至2025年： 低估值组平均年化回报：3.5% 中等估值组平均年化回报：5.6% 高估</summary>
+    <title>有人认为，银行股长期回报主要来自分红，银行之间差</title>
+    <updated>2026-11-28T17:40:12.309Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>薛定谔</name>
+    </author>
+    <category term="交易笔记" scheme="https://mazhenren.github.io/impulsewave/categories/%E4%BA%A4%E6%98%93%E7%AC%94%E8%AE%B0/"/>
+    <category term="黄金" scheme="https://mazhenren.github.io/impulsewave/tags/%E9%BB%84%E9%87%91/"/>
+    <content>
+      <![CDATA[<p>2026.09.18</p><p>黄金继续增持0.1%</p><p><img src="https://cdn.jsdelivr.net/gh/mazhenren/impulsewave@gh-pages/images/planet/102153/20260918_0932_22258258485258880_01.jpg" alt="图1" width="1080" height="1798" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/impulsewave/images/planet/102153/20260918_0932_22258258485258880_01.jpg'"></p><p><img src="https://cdn.jsdelivr.net/gh/mazhenren/impulsewave@gh-pages/images/planet/102153/20260918_0932_22258258485258880_02.jpg" alt="图2" width="1080" height="1650" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/impulsewave/images/planet/102153/20260918_0932_22258258485258880_02.jpg'"></p>]]>
+    </content>
+    <id>https://mazhenren.github.io/impulsewave/plants/8ff915a7/</id>
+    <link href="https://mazhenren.github.io/impulsewave/plants/8ff915a7/"/>
+    <published>2026-09-18T01:32:00.000Z</published>
+    <summary>黄金继续增持0.1%</summary>
+    <title>黄金继续增持0.1%</title>
+    <updated>2026-11-28T17:40:12.309Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>薛定谔</name>
+    </author>
+    <category term="交易笔记" scheme="https://mazhenren.github.io/impulsewave/categories/%E4%BA%A4%E6%98%93%E7%AC%94%E8%AE%B0/"/>
+    <category term="交易感悟" scheme="https://mazhenren.github.io/impulsewave/tags/%E4%BA%A4%E6%98%93%E6%84%9F%E6%82%9F/"/>
+    <content>
+      <![CDATA[<p>心气没了</p><p>最近，看到一段话，大意是：</p><p>一定要珍惜身体尚存的欲望，想去的地方抓紧去，想吃的东西抓紧吃，想爱的人抓紧爱。因为你不知道哪一天，这些就都不想要了。</p><p>少年心气是不可再生之物，那种不计后果的冲动，对世界毫无保留的热情，会随着时间自然消散。年纪大了后，可能很难再为一场日落心潮澎湃。现在别怕做没有意义的事，人是靠热爱和感受活着。</p><p>先说一个常见的误会：少年时能为一场橘色日落驻足半小时，为一碗巷口小食穿越大半座城，为一句心动的话雀跃一整周。大多数人以为，年轻时的快乐值钱，是因为那时候的风景更好、东西更好吃。</p><p>真是这样吗？不是的。</p><p>复刻不了的不是海，是赶路时的期待，是穷游的窘迫，是挚友在身边的热闹，是人生第一次看海的新鲜感。这些东西打包在一起，才叫少年游。风景只是其中最便宜的那一样，花钱就能买回来。其余几样，过了那个时节，花多少钱都买不齐。</p><p>比如看烟花。小时候搬个板凳在院子里等，天没黑就坐好了，那两小时比烟花本身还开心。后来再看烟花，站在最好的位置，拍最清楚的视频，心里却在想，明天上班要早起。</p><p>烟花没变，等烟花的心境没了。</p><p>还有人说，这是人变冷漠了。对此，我也不认同。</p><p>年轻时的情绪为什么强烈？</p><p>不是荷尔蒙多就完了。是因为那时候心里是空的，没什么压力，没有琐事占着，也没有经验替你预判结果。对世界的每一次触碰都是头一回，情绪可以毫无阻碍地流进来。</p><p>后来呢？</p><p>注意力被切得七零八落。工作、家庭、责任，一层一层挤进来，心里装的全是沉甸甸的事。别说专程去看一场山海，下班路过江边，都未必愿意多走两步。</p><p>不是江不漂亮了，是你腾不出一整块的情绪，去接住一场风景砸过来的震荡。情绪这东西跟接待客人一样，家里堆满了杂物，客人来了也没地方坐。</p><p>所以准确的说法是：不是心变硬了，是心变挤了。</p><p>南宋有个词人叫刘过，一生没做过官，漂泊江湖。五十二岁那年，他重游二十年前到过的南楼，写下一首《唐多令》，末尾三句是：</p><p>欲买桂花同载酒，终不似，少年游。</p><p>用大白话说：桂花和酒都买得到，船也还在，可怎么凑，都凑不出当年那场少年游了。</p><p>这三个字很妙，是“终不似”，不是“全没有”。刘过没有说人生再无乐趣，他说的是，同样一套装备，游出来的滋味不一样了。</p><p>区别在于，前者让人绝望，后者只是怅惘。</p><p>写下这句词的时候，刘过在做什么？他正在和朋友登楼聚会，有酒有歌。一个五十二岁、漂泊一生的老人，他还在登楼，还在组局，还在写词。</p><p>八百年后的人记住的，恰恰是他这场不似的重游。</p><p>少年游是回不去了。但桂花还开，酒还买得起，楼还在。</p><p>中年游，也是游。</p><p>诚然，人不能只靠热爱活着，我们都要谋生、要担责、要处理一地鸡毛。少年心气也确实不可再生，但每一个当下的心动，都值得被认真接住。</p><p>毕竟，今天的你，已经是余生里最年轻的你了。</p>]]>
+    </content>
+    <id>https://mazhenren.github.io/impulsewave/plants/4523041f/</id>
+    <link href="https://mazhenren.github.io/impulsewave/plants/4523041f/"/>
+    <published>2026-09-16T22:56:00.000Z</published>
+    <summary>心气没了 最近，看到一段话，大意是： 一定要珍惜身体尚存的欲望，想去的地方抓紧去，想吃的东西抓紧吃，想爱的人抓紧爱。因为你不知道哪一天，这些就都不想要了。 少年心气是不可再生之物，那种不计后果的冲动，</summary>
+    <title>心气没了</title>
+    <updated>2026-11-28T17:40:12.309Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>薛定谔</name>
+    </author>
+    <category term="交易笔记" scheme="https://mazhenren.github.io/impulsewave/categories/%E4%BA%A4%E6%98%93%E7%AC%94%E8%AE%B0/"/>
+    <content>
+      <![CDATA[<p>真人 黄金还能上车多吗</p>]]>
+    </content>
+    <id>https://mazhenren.github.io/impulsewave/plants/4a75d6b6/</id>
+    <link href="https://mazhenren.github.io/impulsewave/plants/4a75d6b6/"/>
+    <published>2026-09-11T03:48:00.000Z</published>
+    <summary>真人 黄金还能上车多吗</summary>
+    <title>真人 黄金还能上车多吗</title>
+    <updated>2026-11-28T17:40:12.309Z</updated>
   </entry>
 </feed>
