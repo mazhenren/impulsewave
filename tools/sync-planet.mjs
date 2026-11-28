@@ -241,7 +241,7 @@ for (const issue of plain) {
     // v9：图片改为下载到 source/images/planet/<n>/ 并改写为站内路径
     // v10：移除 sitemap/visibility 关闭项，星球帖正常进入 sitemap 与站内搜索
     // v11：支持「### 日期」覆盖发布时间（补录旧文）
-    .update([issue.title, issue.body || '', labels.join(','), pinned, featured, 'fm-v11'].join('\u0000'))
+    .update([issue.title, issue.body || '', labels.join(','), pinned, featured, date, 'fm-v11'].join('\u0000'))
     .digest('hex')
     .slice(0, 12);
 
