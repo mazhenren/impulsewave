@@ -52,6 +52,8 @@ async function compressJs(raw) {
  * 只做语义安全的压缩：不重排 CSS、不改 JS 变量名。
  */
 hexo.extend.filter.register('after_generate', async function () {
+  // 临时诊断开关：HEXO_SKIP_MINIFY=1 时跳过压缩，用于定位构建耗时
+  if (process.env.HEXO_SKIP_MINIFY === '1') return;
   const context = this;
   const routes = context.route.list().filter((p) => /\.(html|css|js)$/i.test(p));
   let before = 0;

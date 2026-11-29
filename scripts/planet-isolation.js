@@ -1,6 +1,10 @@
 /**
- * 星球帖判定与隔离：星球帖保留独立文章页，且**只从专栏列表（/posts/）排除**。
- * 归档、分类、标签、站内搜索、RSS 等其它出口都会包含星球帖。
+ * 星球帖判定与隔离：星球帖保留独立文章页与 /plants/ 信息流，
+ * 从专栏列表（/posts/）与日期归档（/archives/）排除；
+ * 分类、标签、站内搜索、RSS 等其它出口仍包含星球帖。
+ *
+ * 归档排除的原因：2000+ 篇帖会产生数百个分页且单页体积巨大，
+ * 实测占掉站点近一半体积与构建时间，而归档页几乎没有访问价值。
  *
  * 判定依据：tools/sync-planet.mjs 生成的帖子文件名为 planet-<Issue编号>.md。
  * v2 主题对 front matter 做严格 schema 校验，因此星球帖不再带自定义 planet 字段。
@@ -134,6 +138,83 @@ function indexGenerator(locals) {
 }
 
 hexo.extend.generator.register('index', indexGenerator);
+
+/**
+ * 覆盖 hexo-generator-archive：归档页只收专栏文章。
+ * 逻辑与内置生成器一致，仅在排序后剔除星球帖。
+ */
+function archiveGenerator(locals) {
+  const config = this.config;
+  const ag = config.archive_generator || {};
+  const paginationDir = config.pagination_dir || 'page';
+  const perPage = ag.per_page == null ? config.per_page : ag.per_page;
+
+  let archiveDir = String(config.archive_dir || 'archives');
+  if (archiveDir[archiveDir.length - 1] !== '/') archiveDir += '/';
+
+  const allPosts = locals.posts.sort(ag.order_by || '-date').filter(p => !isPlanetPost(p));
+  const result = [];
+  if (!allPosts.length) return result;
+
+  const fmtNum = num => String(num).padStart(2, '0');
+
+  function generate(path, posts, options = {}) {
+    options.archive = true;
+    result.push(...pagination(path, posts, {
+      perPage,
+      layout: ['archive', 'index'],
+      format: paginationDir + '/%d/',
+      data: options
+    }));
+  }
+
+  generate(archiveDir, allPosts);
+  if (!ag.yearly) return result;
+
+  const grouped = {};
+  allPosts.forEach(post => {
+    const year = post.date.year();
+    const month = post.date.month() + 1;
+    if (!grouped[year]) grouped[year] = Array.from({ length: 13 }, () => []);
+    grouped[year][0].push(post);
+    grouped[year][month].push(post);
+    if (ag.daily) {
+      const day = post.date.date();
+      if (!grouped[year][month].day) grouped[year][month].day = {};
+      (grouped[year][month].day[day] || (grouped[year][month].day[day] = [])).push(post);
+    }
+  });
+
+  const { Query } = this.model('Post');
+
+  Object.keys(grouped).forEach(yearKey => {
+    const year = +yearKey;
+    const data = grouped[yearKey];
+    const url = archiveDir + year + '/';
+    if (!data[0].length) return;
+
+    generate(url, new Query(data[0]), { year });
+    if (!ag.monthly && !ag.daily) return;
+
+    for (let month = 1; month <= 12; month++) {
+      const monthData = data[month];
+      if (!monthData.length) continue;
+      if (ag.monthly) {
+        generate(url + fmtNum(month) + '/', new Query(monthData), { year, month });
+      }
+      if (!ag.daily) continue;
+      for (let day = 1; day <= 31; day++) {
+        const dayData = monthData.day && monthData.day[day];
+        if (!dayData || !dayData.length) continue;
+        generate(url + fmtNum(month) + '/' + fmtNum(day) + '/', new Query(dayData), { year, month, day });
+      }
+    }
+  });
+
+  return result;
+}
+
+hexo.extend.generator.register('archive', archiveGenerator);
 
 /**
  * 覆盖内置 post 生成器（node_modules/hexo/dist/plugins/generator/post.js 逻辑）：
