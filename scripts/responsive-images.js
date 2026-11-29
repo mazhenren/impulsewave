@@ -11,6 +11,7 @@
  *   1. src 前置 Gcore CDN，加速国内访问（CDN 上就是 public/ 里的原图）
  *   2. 补 width/height 防止布局抖动，并启用浏览器原生懒加载
  *   3. CDN 不可用时 onerror 回源站内地址，避免图片空白
+ *   4. 挂 data-fancybox 分组，点击弹灯箱放大（主题按此属性决定是否加载 Fancybox）
  *
  * 刻意不添加 class="lazy"、不输出 srcset：没有多尺寸变体，
  * 用原生懒加载即可，也避免与主题 img_lazyload 出现两套懒加载逻辑。
@@ -87,11 +88,14 @@ async function rewriteTag(tag, root) {
   if (!src || /^data:/i.test(src)) return tag;
 
   const routePath = toRoutePath(src, root);
-  if (!routePath || isAvatar(routePath)) return tag;
+  if (routePath && isAvatar(routePath)) return tag;
+
+  // 外链图只挂灯箱，不改写地址与尺寸
+  if (!routePath) return injectAttrs(tag, ' data-fancybox="post"');
 
   const size = await readSize(routePath);
 
-  let attrs = '';
+  let attrs = ' data-fancybox="post"';
   if (size) {
     if (!/\bwidth\s*=/i.test(tag)) attrs += ` width="${size.width}"`;
     if (!/\bheight\s*=/i.test(tag)) attrs += ` height="${size.height}"`;

@@ -213,9 +213,14 @@ features:
     # 自托管：懒加载处于关键渲染路径，第三方 CDN 超时会导致图片永远停在占位符。
     # 主题 asset-loader 会自动补站点前缀，这里必须写站点内相对路径
     js: js/lazyload.min.js
-  # 激进优化：关闭灯箱、链接预取与滚动揭示动画
+  # 灯箱：自托管 Fancybox 5（source/js/fancybox、source/css/fancybox），不走 CDN
   lightbox:
-    enabled: false
+    enabled: true
+    js: js/fancybox/fancybox.umd.js
+    css: css/fancybox/fancybox.css
+    # 正文容器是 article.md-text；评论区图片由主题默认的 .with-fancybox 覆盖
+    selector: .md-text img
+  # 激进优化：关闭链接预取与滚动揭示动画
   link_prefetch:
     enabled: false
   reveal:

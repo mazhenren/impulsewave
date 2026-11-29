@@ -11,6 +11,7 @@
     "version": "8.1.2"
   },
   "dependencies": {
+    "@fancyapps/ui": "^5.0.36",
     "clean-css": "^5.3.3",
     "hexo": "^8.1.2",
     "hexo-abbrlink": "^2.2.1",
