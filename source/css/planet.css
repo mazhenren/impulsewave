@@ -149,24 +149,52 @@
   font-size: 14px;
 }
 
-/* 信息流分批加载按钮：跟着卡片宽度，沿用主题描边风格 */
-.planet-load-more {
-  display: block;
-  width: 100%;
+/* 信息流分页条 */
+.planet-pager {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
   margin: 1rem 0 2rem;
-  padding: 0.6rem 0;
+  font-size: 13px;
+  color: var(--text-p2);
+}
+
+.planet-pager-btn {
+  padding: 0.3rem 0.8rem;
   font-size: 13px;
   color: var(--text-p2);
   background: var(--block);
   border: 1px solid var(--block-border);
-  border-radius: 8px;
+  border-radius: 6px;
   cursor: pointer;
   transition: color .15s ease, border-color .15s ease;
 }
 
-.planet-load-more:hover {
+.planet-pager-btn:hover:not(:disabled) {
   color: var(--accent);
   border-color: var(--accent);
+}
+
+.planet-pager-btn:disabled {
+  opacity: .45;
+  cursor: not-allowed;
+}
+
+.planet-pager-info {
+  padding: 0 0.3rem;
+  color: var(--text-p2);
+}
+
+.planet-pager-size select {
+  padding: 0.28rem 0.4rem;
+  font-size: 13px;
+  color: var(--text-p2);
+  background: var(--block);
+  border: 1px solid var(--block-border);
+  border-radius: 6px;
+  cursor: pointer;
 }
 
 .planet-feed .body p.title {

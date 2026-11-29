@@ -1037,8 +1037,8 @@
 
   /* ============ 信息流页入口 ============ */
 
-  // 分批渲染：2000+ 条一次性建 DOM 会卡死页面，滚动到底再续一批
-  var PAGE_SIZE = 20;
+  // 分页：2000+ 条一次性建 DOM 会卡死页面，按页渲染
+  var PAGE_SIZES = [20, 50];
 
   function initFeed() {
     var container = document.querySelector('.planet-feed[data-api]');
@@ -1056,21 +1056,64 @@
       var pinned = data.posts.filter(function (p) { return p && p.pinned; });
       var all = data.posts.filter(function (p) { return p && !p.pinned; });
 
-      var state = { list: all, rendered: 0 };
+      var state = { list: all, page: 1, size: PAGE_SIZES[0] };
 
-      var more = document.createElement('button');
-      more.type = 'button';
-      more.className = 'planet-load-more';
-      more.textContent = '加载更多';
-      more.hidden = true;
+      var pager = document.createElement('div');
+      pager.className = 'planet-pager';
+      pager.hidden = true;
 
-      function appendBatch() {
-        var batch = state.list.slice(state.rendered, state.rendered + PAGE_SIZE);
-        if (!batch.length) return;
+      var prev = document.createElement('button');
+      prev.type = 'button';
+      prev.className = 'planet-pager-btn';
+      prev.textContent = '上一页';
+
+      var info = document.createElement('span');
+      info.className = 'planet-pager-info';
+
+      var next = document.createElement('button');
+      next.type = 'button';
+      next.className = 'planet-pager-btn';
+      next.textContent = '下一页';
+
+      var sizeLabel = document.createElement('label');
+      sizeLabel.className = 'planet-pager-size';
+      var sizeSelect = document.createElement('select');
+      PAGE_SIZES.forEach(function (n) {
+        var opt = document.createElement('option');
+        opt.value = String(n);
+        opt.textContent = n + ' 条/页';
+        sizeSelect.appendChild(opt);
+      });
+      sizeSelect.value = String(state.size);
+      sizeLabel.appendChild(sizeSelect);
+
+      sizeSelect.addEventListener('change', function () {
+        state.size = Number(sizeSelect.value) || PAGE_SIZES[0];
+        state.page = 1;
+        render(true);
+      });
+      prev.addEventListener('click', function () {
+        if (state.page > 1) { state.page -= 1; render(true); }
+      });
+      next.addEventListener('click', function () {
+        state.page += 1;
+        render(true);
+      });
+
+      function render(scrollTop) {
+        var total = Math.max(1, Math.ceil(state.list.length / state.size));
+        if (state.page > total) state.page = total;
+        if (state.page < 1) state.page = 1;
+        var start = (state.page - 1) * state.size;
+        var batch = state.list.slice(start, start + state.size);
+
+        container.innerHTML = '';
+        // 置顶帖只出现在第一页
+        if (state.page === 1 && pinned.length) renderPinned(container, pinned);
+
         var frag = document.createDocumentFragment();
         batch.forEach(function (item) { frag.appendChild(buildPost(item, author)); });
         container.appendChild(frag);
-        state.rendered += batch.length;
 
         container.querySelectorAll('.timenode').forEach(function (node) {
           if (!node.dataset.collapseInit) setupCollapse(node);
@@ -1081,39 +1124,35 @@
         }
         hydrateWaline(container, batch);
 
-        more.hidden = state.rendered >= state.list.length;
-      }
+        info.textContent = '第 ' + state.page + ' / ' + total + ' 页';
+        prev.disabled = state.page <= 1;
+        next.disabled = state.page >= total;
+        pager.hidden = state.list.length <= state.size;
 
-      function reset(list) {
-        state.list = list;
-        state.rendered = 0;
-        container.innerHTML = '';
-        appendBatch();
-        if (state.list.length > PAGE_SIZE && !more.parentNode) {
-          container.parentNode.insertBefore(more, container.nextSibling);
+        if (scrollTop) {
+          var top = container.getBoundingClientRect().top + window.pageYOffset - 80;
+          window.scrollTo({ top: top > 0 ? top : 0, behavior: 'smooth' });
         }
       }
 
       try {
-        if (pinned.length) renderPinned(container, pinned);
-        reset(all);
+        render(false);
+        pager.appendChild(prev);
+        pager.appendChild(info);
+        pager.appendChild(next);
+        pager.appendChild(sizeLabel);
+        container.parentNode.insertBefore(pager, container.nextSibling);
+
         if (all.length) {
           buildFilter(container, all, function (label) {
-            var filtered = !label
+            state.list = !label
               ? all
               : all.filter(function (item) {
                   return (item.tags || []).some(function (t) { return tagName(t) === label; });
                 });
-            reset(filtered);
+            state.page = 1;
+            render(true);
           });
-        }
-        more.addEventListener('click', appendBatch);
-        // 滚到「加载更多」附近自动续一屏
-        if ('IntersectionObserver' in window) {
-          var io = new IntersectionObserver(function (entries) {
-            if (entries.some(function (e) { return e.isIntersecting; })) appendBatch();
-          }, { rootMargin: '600px' });
-          io.observe(more);
         }
       } catch (err) {
         container.dataset.rendered = 'error';
