@@ -217,6 +217,39 @@ function archiveGenerator(locals) {
 hexo.extend.generator.register('archive', archiveGenerator);
 
 /**
+ * 主题的 layout/archive.ejs 不走分页数据，而是直接遍历 site.posts，
+ * 因此只剔除生成器数据不足以让星球帖离开归档页（每页仍会内联全部帖子）。
+ * 这里在构建期给该视图打最小补丁：遍历前先过滤星球帖。
+ * 补丁依赖模板原文的那一行，主题升级若改写它会失败——失败只告警，不阻断构建。
+ */
+hexo.extend.filter.register('template_locals', function (locals) {
+  if (locals && typeof locals.isPlanetPost !== 'function') locals.isPlanetPost = isPlanetPost;
+  return locals;
+});
+
+hexo.extend.filter.register('before_generate', function () {
+  let view = null;
+  try {
+    view = hexo.theme.getView('archive');
+  } catch (err) {
+    view = null;
+  }
+  const content = view && view.data && view.data._content;
+  if (typeof content !== 'string') {
+    hexo.log.warn('[planet-archive] 未取到归档模板，跳过补丁');
+    return;
+  }
+  const needle = "site.posts.sort('date', -1).each(function(post) {";
+  if (content.indexOf(needle) === -1) {
+    hexo.log.warn('[planet-archive] 归档模板结构与预期不一致，跳过补丁（归档页仍会包含星球帖）');
+    return;
+  }
+  hexo.theme.setView('archive.ejs', content.replace(needle,
+    "site.posts.filter(function(p) { return !isPlanetPost(p) }).sort('date', -1).each(function(post) {"));
+  hexo.log.info('[planet-archive] 归档模板已打补丁：排除星球帖');
+}, 3);
+
+/**
  * 覆盖内置 post 生成器（node_modules/hexo/dist/plugins/generator/post.js 逻辑）：
  * 星球帖文章页必须仍然生成，prev/next 只在同类内容里串联，
  * 避免博客文章页出现「下一篇：星球帖」。
