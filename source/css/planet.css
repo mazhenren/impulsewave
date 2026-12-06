@@ -542,6 +542,48 @@
   color: white;
 }
 
+/* 折叠态：隐藏超出部分的标签，并让「展开全部」按钮吸在末尾 */
+.planet-filter.collapsed .planet-chip[data-extra] {
+  display: none;
+}
+
+.planet-filter-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  padding: 6px 12px;
+  border-radius: 16px;
+  border: 1px dashed var(--block-border);
+  background: transparent;
+  color: var(--theme);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all .15s ease-in-out;
+}
+
+.planet-filter-toggle:after {
+  content: '';
+  width: 6px;
+  height: 6px;
+  margin-top: -3px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg);
+  transition: transform .2s ease;
+}
+
+.planet-filter-toggle[aria-expanded="true"]:after {
+  margin-top: 2px;
+  transform: rotate(-135deg);
+}
+
+.planet-filter-toggle:hover {
+  background: var(--block);
+}
+
 @media (max-width: 500px) {
   .planet-filter {
     flex-wrap: nowrap;

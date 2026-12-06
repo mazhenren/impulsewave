@@ -19,6 +19,8 @@
   var COLLAPSE_HEIGHT = 400;
   // 正文字符数阈值：与高度阈值满足任一条件即折叠（移动端/PC 使用同一套阈值）
   var COLLAPSE_CHARS = 300;
+  // 话题标签栏默认折叠时露出的标签个数（不含「全部」）
+  var FILTER_VISIBLE = 18;
 
   var feedPromise = null;
   function loadFeed() {
@@ -723,7 +725,8 @@
     if (!names.length) return;
 
     var bar = document.createElement('div');
-    bar.className = 'planet-filter';
+    // 标签过多时默认折叠，只露出前 FILTER_VISIBLE 个
+    bar.className = names.length > FILTER_VISIBLE ? 'planet-filter collapsed' : 'planet-filter';
 
     var all = document.createElement('button');
     all.type = 'button';
@@ -731,14 +734,32 @@
     all.textContent = '全部 ' + posts.length;
     bar.appendChild(all);
 
-    names.forEach(function (name) {
+    names.forEach(function (name, i) {
       var chip = document.createElement('button');
       chip.type = 'button';
       chip.className = 'planet-chip';
       chip.dataset.label = name;
+      if (i >= FILTER_VISIBLE) chip.dataset.extra = '1';
       chip.textContent = name + ' ' + counts[name];
       bar.appendChild(chip);
     });
+
+    var toggle = null;
+    if (names.length > FILTER_VISIBLE) {
+      toggle = document.createElement('button');
+      toggle.type = 'button';
+      toggle.className = 'planet-filter-toggle';
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.textContent = '展开全部 ' + names.length + ' 个标签';
+      bar.appendChild(toggle);
+    }
+
+    function setExpanded(expanded) {
+      if (!toggle) return;
+      bar.classList.toggle('collapsed', !expanded);
+      toggle.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+      toggle.textContent = expanded ? '收起' : '展开全部 ' + names.length + ' 个标签';
+    }
 
     function apply(selected) {
       bar.querySelectorAll('.planet-chip').forEach(function (chip) {
@@ -746,12 +767,18 @@
           ? chip.dataset.label === selected
           : !chip.dataset.label;
         chip.classList.toggle('active', active);
+        // 选中了被折叠的标签时自动展开，避免高亮项看不见
+        if (active && chip.dataset.extra) setExpanded(true);
       });
       // 分批渲染下不能只隐藏已生成的卡片，交给入口按标签重新渲染
       if (typeof onSelect === 'function') onSelect(selected);
     }
 
     bar.addEventListener('click', function (e) {
+      if (toggle && e.target.closest('.planet-filter-toggle')) {
+        setExpanded(bar.classList.contains('collapsed'));
+        return;
+      }
       var chip = e.target.closest('.planet-chip');
       if (!chip) return;
       apply(chip.dataset.label || null); // 「全部」无 data-label → 重置
